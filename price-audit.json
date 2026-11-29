@@ -1,0 +1,9 @@
+{
+  "checkedAt": null,
+  "checkedOffers": 0,
+  "updatedOffers": 0,
+  "updatedByCountry": {},
+  "pendingOffers": 0,
+  "pending": [],
+  "note": "El primer ciclo automático se ejecutará al publicar el repositorio. Las ofertas sin confirmación conservarán su precio y fecha anteriores."
+}
