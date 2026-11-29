@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T08:53:33+00:00",
+  "generatedAt": "2026-11-29T18:51:09+00:00",
   "source": "GPU Duel · catálogo de ofertas directas",
   "countries": {
     "PE": {
@@ -835,7 +835,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 19899.0,
+          "amount": 19939.0,
           "product": "ASUS Prime EVO OC 16 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -1025,7 +1025,7 @@
         },
         {
           "gpu": "rx-9070-gre",
-          "amount": 13869.0,
+          "amount": 13829.0,
           "product": "ASUS 12 GB · 90YV0MW0-M0AA00",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
