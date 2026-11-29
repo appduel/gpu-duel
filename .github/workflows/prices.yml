@@ -3,6 +3,9 @@ name: GPU Duel prices and Pages
 on:
   schedule:
     - cron: '37 13 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prices.yml', 'scripts/update_prices.py']
   workflow_dispatch:
 
 permissions:
@@ -40,10 +43,14 @@ jobs:
         run: |
           mkdir -p dist
           cp index.html GPU-Duel-v1.0.html prices.json price-audit.json dist/
+      - name: Allow artifact metadata to settle
+        run: sleep 10
       - name: Upload static app and price catalog
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Wait for artifact indexing
+        run: sleep 15
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
