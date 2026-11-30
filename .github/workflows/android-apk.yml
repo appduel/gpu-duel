@@ -1,0 +1,39 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - 'app-base.html'
+      - 'scripts/patch_android_legal.py'
+      - '.github/workflows/android-apk.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: Install Android SDK components
+        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.1'
+      - name: Prepare offline app
+        run: |
+          mkdir -p android/app/src/main/assets
+          cp app-base.html android/app/src/main/assets/index.html
+          python3 scripts/patch_android_legal.py android/app/src/main/assets/index.html
+      - name: Build and sign APK
+        run: bash android/build.sh android/build/GPU-Duel-online-offline.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GPU-Duel-online-offline-APK
+          path: android/build/GPU-Duel-online-offline.apk
+          retention-days: 30

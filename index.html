@@ -8,7 +8,7 @@
 <style>html,body,iframe{width:100%;height:100%;margin:0;border:0;overflow:hidden;background:#071b2b}iframe{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh}</style>
 </head>
 <body>
-<iframe id="gpu-duel-app" title="GPU Duel v1.0" src="./app-base.html"></iframe>
+<iframe id="gpu-duel-app" title="GPU Duel v1.0"></iframe>
 <script>
 (()=>{
  const notice=`<summary>Legales, fuentes y metodología</summary>
@@ -27,6 +27,7 @@
   apply();
   new MutationObserver(apply).observe(doc.documentElement,{subtree:true,childList:true,characterData:true});
  });
+ frame.src="./app-base.html?refresh="+Date.now();
 })();
 </script>
 </body>

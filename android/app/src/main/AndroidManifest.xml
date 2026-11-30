@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pe.gpuduelo.compare.games"
+    android:versionCode="19" android:versionName="1.1 BETA">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
+    <application android:hardwareAccelerated="true" android:label="GPU Duel v1.0 BETA" android:theme="@android:style/Theme.Material.NoActionBar"
+        android:icon="@drawable/gpu_duel_logo" android:allowBackup="false" android:usesCleartextTraffic="false">
+        <activity android:name="pe.gpuduelo.MainActivity" android:exported="true"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
