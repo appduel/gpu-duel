@@ -25,7 +25,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p dist
-          cp index.html GPU-Duel-v1.0.html prices.json price-audit.json dist/
+          cp index.html GPU-Duel-v1.0.html app-base.html prices.json price-audit.json dist/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
