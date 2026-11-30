@@ -23,3 +23,5 @@ El comprobador no completa CAPTCHAs ni intenta superar bloqueos de tiendas. La m
 En **Settings → Pages**, selecciona **GitHub Actions** como fuente. El workflow publicará `index.html`, `GPU-Duel-v1.0.html`, `prices.json` y `price-audit.json`.
 
 Las copias HTML y APK descargadas son archivos estáticos: no reciben cambios de código automáticamente. La web publicada siempre consulta el catálogo central; para que una APK ya instalada obtenga precios en línea, debe haberse compilado con la versión que incluye la sincronización central.
+
+https://cesarleo2906.github.io/gpu-duel/
