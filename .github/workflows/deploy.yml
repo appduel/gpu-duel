@@ -1,4 +1,5 @@
 name: Deploy GPU Duel and Android APK
+# Publishes the reviewed catalog and audit with the web app and Android APK.
 
 on:
   push:
