@@ -573,22 +573,45 @@
     }
   ],
   "manualReview": {
-    "checkedAt": "2026-12-01T19:05:17Z",
-    "offersReviewed": 20,
-    "offersConfirmed": 20,
+    "checkedAt": "2026-12-01T20:10:00Z",
+    "offersReviewed": 22,
+    "offersConfirmed": 22,
     "confirmedByCountry": {
       "PE": 7,
       "MX": 1,
-      "AR": 5,
+      "AR": 7,
       "BR": 7
     },
     "pendingOffersAfterReview": 70,
-    "note": "20 fichas individuales confirmadas manualmente. Se conservaron solo precios y monedas visibles en la ficha; el precio local en PEN para Suministros Sercom y CyberCat fue publicado directamente por la tienda. Las fichas sin acceso o con datos contradictorios permanecen pendientes.",
+    "note": "20 fichas individuales confirmadas manualmente. Se conservaron solo precios y monedas visibles en la ficha; el precio local en PEN para Suministros Sercom y CyberCat fue publicado directamente por la tienda. Las fichas sin acceso o con datos contradictorios permanecen pendientes. En esta revisión se añadieron 2 ofertas directas de Venex (RX 9070 XT y RTX 5070), con fichas y stock verificados; las otras tres tiendas solicitadas se registran para nueva consulta porque sus fichas/precios observados no tuvieron verificación actual suficiente.",
     "pendingByCountry": {
       "PE": 21,
       "MX": 28,
       "AR": 2,
       "BR": 19
     }
-  }
+  },
+  "retailerFollowUp": [
+    {
+      "country": "AR",
+      "store": "Compra Gamer",
+      "status": "pendiente de revalidación",
+      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5070_12GB_GDDR7_VENTUS_3X_OC_17935?agrup=2&listado_prod=1-10585",
+      "reason": "La ficha individual no fue accesible para lectura directa; el precio y stock disponibles en el índice provienen de un rastreo del mes anterior."
+    },
+    {
+      "country": "AR",
+      "store": "FullH4rd",
+      "status": "pendiente de revalidación",
+      "url": "https://fullh4rd.com.ar/prod/30184/placa-de-video-radeon-rx-9070-xt-16gb-powercolor-reaper",
+      "reason": "La ficha individual respondió HTTP 403; el índice conserva un precio observado en un rastreo de hace dos meses."
+    },
+    {
+      "country": "AR",
+      "store": "Libre Opción",
+      "status": "pendiente de revalidación",
+      "url": "https://libreopcion.com.ar/placa-de-video-gigabyte-rtx-5070-eagle-oc-12gb-P743636",
+      "reason": "La ficha individual muestra RTX 5070 Gigabyte Eagle OC sin stock y una cuota de ARS 1.467.904, pero el contenido recuperado fue rastreado el mes anterior; no se registra como oferta actual."
+    }
+  ]
 }
