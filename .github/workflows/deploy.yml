@@ -1,4 +1,4 @@
-name: Deploy GPU Duel to Pages
+name: Deploy GPU Duel and Android APK
 
 on:
   push:
@@ -20,16 +20,31 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Prepare site
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - name: Install Android SDK components
+        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.1'
+      - name: Prepare offline app
         run: |
-          mkdir -p dist
+          mkdir -p android/app/src/main/assets
+          cp app-base.html android/app/src/main/assets/index.html
+          python3 scripts/patch_android_legal.py android/app/src/main/assets/index.html
+      - name: Build and verify Android APK
+        run: bash android/build.sh android/build/GPU-Duel-online-offline.apk
+      - name: Prepare website and APK download
+        run: |
+          mkdir -p dist/downloads
           cp index.html GPU-Duel-v1.0.html app-base.html prices.json price-audit.json dist/
-      - name: Upload site
+          cp android/build/GPU-Duel-online-offline.apk dist/downloads/GPU-Duel.apk
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - name: Deploy site
+      - name: Publish website and APK
         id: deployment
         uses: actions/deploy-pages@v4
