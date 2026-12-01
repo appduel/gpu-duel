@@ -9,7 +9,7 @@
     "CL": 3,
     "BR": 1
   },
-  "pendingOffers": 90,
+  "pendingOffers": 70,
   "pending": [
     {
       "country": "PE",
@@ -69,14 +69,6 @@
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-5070-ti",
-      "store": "TecnoKat",
-      "url": "https://tecnokat.com.pe/producto/tarjeta-de-video-16g-gb-rtx5070ti-gm-oc-gd7-com-1005",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
       "gpu": "geforce-rtx-5060-ti-16gb",
       "store": "Gaming World Perú",
       "url": "https://www.gamingworldperu.com/producto/tarjeta-de-video-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7/",
@@ -85,27 +77,11 @@
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-5080",
-      "store": "Suministros Sercom",
-      "url": "https://www.suministrossercom.com/product/geforce-rtx-5080-gaming-oc-16gb/",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
       "gpu": "geforce-rtx-5090",
       "store": "Compu & Visión",
       "url": "https://compuvisionperu.pe/CYM/shop-product-detail.php?prod=3753",
       "keptCheckedAt": "2026-11-25",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
-      "gpu": "geforce-rtx-5090",
-      "store": "CyberCat SAC",
-      "url": "https://www.cybercatsac.com/producto/asus-rog-astral-lc-geforce-rtx-5090-32gb-gdrr7-oc-edition",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "product page exceeded read limit"
     },
     {
       "country": "PE",
@@ -141,14 +117,6 @@
     },
     {
       "country": "PE",
-      "gpu": "rx-7700-xt",
-      "store": "Perú Pixel",
-      "url": "https://perupixel.com/producto/tarjeta-de-video-gigabyte-radeon-rx-7700-xt-gaming-oc-12g-12gb-gddr6-pci-e-4-0/",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
       "gpu": "rx-7800-xt",
       "store": "Compu & Visión",
       "url": "https://compuvisionperu.pe/CYM/shop-product-detail.php?prod=3672",
@@ -162,22 +130,6 @@
       "url": "https://www.omnitechperu.com/producto/vd16gbrx7900gre__tarjeta_de_video_gigabyte_radeon_rx_7900_gre_gamin/",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 500"
-    },
-    {
-      "country": "PE",
-      "gpu": "rx-7800-xt",
-      "store": "Electro A",
-      "url": "https://eac.com.pe/productos/producto/descripcion/amd/componentes-de-pc/tarjetas-de-video/amd-radeon-series/sapphire-pulse-rx-7800-xt-gaming-16gb-gddr6/?producto=43616",
-      "keptCheckedAt": "2026-12-01",
-      "reason": "product page exceeded read limit"
-    },
-    {
-      "country": "PE",
-      "gpu": "rx-7900xtx",
-      "store": "Electro A",
-      "url": "https://eac.com.pe/productos/producto/descripcion/gigabyte/componentes-de-pc/tarjetas-de-video/amd-radeon-series/tarjeta-de-video-gigabyte-rx-7900-xtx-gaming-oc-24g-gddr6-384-bits/?producto=74433",
-      "keptCheckedAt": "2026-12-01",
-      "reason": "product page exceeded read limit"
     },
     {
       "country": "PE",
@@ -332,14 +284,6 @@
       "reason": "HTTP 403"
     },
     {
-      "country": "PE",
-      "gpu": "geforce-rtx-4060-ti-16-gb",
-      "store": "Electro A",
-      "url": "https://eac.com.pe/productos/producto/descripcion/gigabyte/componentes-de-pc/tarjetas-de-video/nvidia-geforce-rtx/tarjeta-de-video-gigabyte-geforce-rtx-4060-ti-windforce-oc-16g-gddr6/?producto=70404",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "product page exceeded read limit"
-    },
-    {
       "country": "MX",
       "gpu": "rx-6500-xt-8-gb",
       "store": "DD Tech",
@@ -460,14 +404,6 @@
       "reason": "HTTP 403"
     },
     {
-      "country": "MX",
-      "gpu": "rx-9060",
-      "store": "Compugamer",
-      "url": "https://compugamer.mx/componentes/tarjeta-de-video-sapphire-pulse-rx9060-8gbgddr6-oc-bulk-11351-25-18",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
       "country": "AR",
       "gpu": "geforce-rtx-5060-ti-8-gb",
       "store": "Armytech",
@@ -477,51 +413,11 @@
     },
     {
       "country": "AR",
-      "gpu": "rx-7800-xt",
-      "store": "NB Informática",
-      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-sapphire-rx7800-xt-pulse-16gb/?entry_category_id=15265647&entry_path=category",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "AR",
-      "gpu": "rx-7700-xt",
-      "store": "NB Informática",
-      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-sapphire-pulse-rx-7700xt-12gb/?entry_category_id=15265647&entry_path=category",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "AR",
       "gpu": "rx-9070-gre",
       "store": "Click Gaming",
       "url": "https://clickgaming.com.ar/producto/placa-de-video-asus-prime-rx-9070gre-o12gb/",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 404"
-    },
-    {
-      "country": "AR",
-      "gpu": "rx-7600-xt",
-      "store": "NB Informática",
-      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-asus-dual-rx7600-xt-o-16gb/?entry_category_id=15265647&entry_path=category",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "AR",
-      "gpu": "geforce-rtx-4060-ti-8-gb",
-      "store": "NB Informática",
-      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-gigabyte-rtx4060ti-gaming-oc-8gb/?entry_category_id=15265647&entry_path=category",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "AR",
-      "gpu": "geforce-rtx-4070-ti-super",
-      "store": "NB Informática",
-      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-gigabyte-rtx-4070ti-super-wf-max-oc-16gb/?entry_category_id=15265647&entry_path=category",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
       "country": "BR",
@@ -565,49 +461,9 @@
     },
     {
       "country": "BR",
-      "gpu": "rx-9060xt",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/36459/placa-de-video-asus-amd-radeon-rx-9060-xt-prime-oc-16gb-gddr6-fsr-ray-tracing-90yv0lf1-m0na00",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
-      "gpu": "rx-9060-xt-8-gb",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/35984/placa-de-video-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9060xtgaming-oc-8gd",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
-      "gpu": "rx-9070xt",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/40805/placa-de-video-gigabyte-amd-radeon-rx-9070-xt-gaming-oc-ice-16gb-gddr6-fsr-ray-tracing-gv-r907xgamingocice-16gd",
-      "keptCheckedAt": "2026-11-26",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
-      "gpu": "rx-9050-8-gb",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/43022/placa-de-video-gigabyte-amd-radeon-rx-9050-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9050gaming-oc-8gd",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
       "gpu": "rx-9060-xt-8-gb",
       "store": "Pichau",
       "url": "https://www.pichau.com.br/placa-de-video-gigabyte-radeon-rx-9060-xt-gaming-oc-8gb-gddr6-128-bit-gv-r9060xtgaming-oc-8gd",
-      "keptCheckedAt": "2026-11-23",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
-      "gpu": "geforce-rtx-5060",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/38293/placa-de-video-msi-nvidia-geforce-rtx-5060-shadow-2x-oc-8gb-gddr7-dlss-ray-tracing-912-v537-038",
       "keptCheckedAt": "2026-11-23",
       "reason": "HTTP 403"
     },
@@ -701,22 +557,6 @@
     },
     {
       "country": "BR",
-      "gpu": "geforce-rtx-4060-ti-16-gb",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/27843/placa-de-video-gigabyte-nvidia-geforce-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss-ray-tracing-gv-n406twf2oc-16gd",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
-      "gpu": "geforce-rtx-4070-ti-super",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/27852/placa-de-video-galax-nvidia-geforce-rtx-4070-ti-super-sg-1-click-oc-16gb-gddr6x-dlss-ray-tracing-47uzm6md6mer",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
       "gpu": "geforce-rtx-4070-super",
       "store": "Pichau",
       "url": "https://www.pichau.com.br/placa-de-video-galax-geforce-rtx-4070-super-1-click-oc-2x-v2-12gb-gddr6x-192-bit-47som7mdabcd",
@@ -731,5 +571,24 @@
       "keptCheckedAt": "2026-11-20",
       "reason": "HTTP 403"
     }
-  ]
+  ],
+  "manualReview": {
+    "checkedAt": "2026-12-01T19:05:17Z",
+    "offersReviewed": 20,
+    "offersConfirmed": 20,
+    "confirmedByCountry": {
+      "PE": 7,
+      "MX": 1,
+      "AR": 5,
+      "BR": 7
+    },
+    "pendingOffersAfterReview": 70,
+    "note": "20 fichas individuales confirmadas manualmente. Se conservaron solo precios y monedas visibles en la ficha; el precio local en PEN para Suministros Sercom y CyberCat fue publicado directamente por la tienda. Las fichas sin acceso o con datos contradictorios permanecen pendientes.",
+    "pendingByCountry": {
+      "PE": 21,
+      "MX": 28,
+      "AR": 2,
+      "BR": 19
+    }
+  }
 }
