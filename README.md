@@ -24,4 +24,4 @@ En **Settings → Pages**, selecciona **GitHub Actions** como fuente. El workflo
 
 Las copias HTML y APK descargadas son archivos estáticos: no reciben cambios de código automáticamente. La web publicada siempre consulta el catálogo central; para que una APK ya instalada obtenga precios en línea, debe haberse compilado con la versión que incluye la sincronización central.
 
-https://cesarleo2906.github.io/gpu-duel/
+https://appduel.github.io/gpu-duel/
