@@ -39,10 +39,27 @@ jobs:
             git commit -m "Refresh verified GPU offers"
             git push
           fi
-      - name: Prepare public website files
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - name: Install Android SDK components
+        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.1'
+      - name: Prepare offline app
         run: |
-          mkdir -p dist
-          cp index.html GPU-Duel-v1.0.html prices.json price-audit.json dist/
+          mkdir -p android/app/src/main/assets
+          cp app-base.html android/app/src/main/assets/index.html
+          python3 scripts/patch_android_legal.py android/app/src/main/assets/index.html
+      - name: Build and verify Android APK
+        run: bash android/build.sh android/build/GPU-Duel-online-offline.apk
+      - name: Prepare public website and APK download
+        run: |
+          mkdir -p dist/downloads
+          cp index.html GPU-Duel-v1.0.html app-base.html prices.json price-audit.json dist/
+          cp android/build/GPU-Duel-online-offline.apk dist/downloads/GPU-Duel.apk
       - name: Allow artifact metadata to settle
         run: sleep 10
       - name: Upload static app and price catalog
