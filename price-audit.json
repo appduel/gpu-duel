@@ -597,42 +597,28 @@
       "store": "Compra Gamer",
       "status": "pendiente de revalidación",
       "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5070_12GB_GDDR7_VENTUS_3X_OC_17935?agrup=2&listado_prod=1-10585",
-      "reason": "La ficha individual no fue accesible para lectura directa; el precio y stock disponibles en el índice provienen de un rastreo del mes anterior."
+      "reason": "La ficha individual no fue accesible para lectura directa (solo iframe); el precio/stock del resultado indexado es del mes anterior, por lo que no se considera vigente."
     },
     {
       "country": "AR",
       "store": "FullH4rd",
       "status": "pendiente de revalidación",
       "url": "https://fullh4rd.com.ar/prod/30184/placa-de-video-radeon-rx-9070-xt-16gb-powercolor-reaper",
-      "reason": "La ficha individual respondió HTTP 403; el índice conserva un precio observado en un rastreo de hace dos meses."
-    },
-    {
-      "country": "AR",
-      "store": "Compra Gamer",
-      "status": "pendiente de revalidación",
-      "url": "https://compragamer.com/producto/Placa_de_Video_MSI_GeForce_RTX_5070_12GB_GDDR7_VENTUS_3X_OC_17935?agrup=2&listado_prod=1-10585",
-      "reason": "Ficha directa sin contenido útil en la consulta (solo iframe); resultado indexado del mes anterior muestra precio/stock, pero no se considera vigente."
-    },
-    {
-      "country": "AR",
-      "store": "FullH4rd",
-      "status": "pendiente de revalidación",
-      "url": "https://fullh4rd.com.ar/prod/30184/placa-de-video-radeon-rx-9070-xt-16gb-powercolor-reaper",
-      "reason": "Ficha individual respondió HTTP 403; solo hay datos indexados de hace dos meses, por lo que no se consideran vigentes."
+      "reason": "La ficha individual respondió HTTP 403; el precio indexado es de hace dos meses, por lo que no se considera vigente."
     },
     {
       "country": "AR",
       "store": "Venex",
       "status": "revalidado",
       "url": "https://www.venex.com.ar/placas-de-video/placa-de-video-powercolor-amd-radeon-rx-9070-xt-reaper-16gb-gddr6.html",
-      "reason": "RX 9070 XT PowerColor Reaper 16 GB a ARS 1.549.990, precio especial; en stock. Precio sin variación frente al dato anterior."
+      "reason": "RX 9070 XT PowerColor Reaper 16 GB: ARS 1.549.990, precio especial; en stock; 12 cuotas anunciadas."
     },
     {
       "country": "AR",
       "store": "Venex",
       "status": "revalidado",
       "url": "https://www.venex.com.ar/componentes-de-pc/placas-de-video/placa-de-video-asus-t1-nvidia-geforce-rtx-5070-12gb-oc.html",
-      "reason": "RTX 5070 ASUS T1 12 GB a ARS 1.799.999, precio especial; en stock. Precio sin variación frente al dato anterior."
+      "reason": "RTX 5070 ASUS T1 12 GB: ARS 1.799.999, precio especial; en stock; 12 cuotas anunciadas."
     },
     {
       "country": "AR",
