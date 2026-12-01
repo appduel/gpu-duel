@@ -583,7 +583,7 @@
       "BR": 7
     },
     "pendingOffersAfterReview": 70,
-    "note": "23 fichas individuales confirmadas manualmente. Se conservaron solo precios y monedas visibles en la ficha; el precio local en PEN para Suministros Sercom y CyberCat fue publicado directamente por la tienda. Las fichas sin acceso o con datos contradictorios permanecen pendientes. En esta revisión se añadieron 2 ofertas directas de Venex (RX 9070 XT y RTX 5070), con fichas y stock verificados; las otras tres tiendas solicitadas se registran para nueva consulta porque sus fichas/precios observados no tuvieron verificación actual suficiente. Se revalidó hoy una ficha de Libre Opción para RTX 5070 Gigabyte Eagle OC 12 GB: precio de ARS 1.553.413 en una cuota con tarjeta, sin stock; se registra como precio publicado, no como oferta disponible.",
+    "note": "23 fichas individuales confirmadas manualmente. Se conservaron solo precios y monedas visibles en la ficha; el precio local en PEN para Suministros Sercom y CyberCat fue publicado directamente por la tienda. Las fichas sin acceso o con datos contradictorios permanecen pendientes. En esta revisión se añadieron 2 ofertas directas de Venex (RX 9070 XT y RTX 5070), con fichas y stock verificados; Compra Gamer y FullH4rd permanecen pendientes porque sus fichas no pudieron revalidarse directamente. Se revalidó hoy una ficha de Libre Opción para RTX 5070 Gigabyte Eagle OC 12 GB: precio de ARS 1.553.413 en una cuota con tarjeta, sin stock; se registra como precio publicado, no como oferta disponible.",
     "pendingByCountry": {
       "PE": 21,
       "MX": 28,
