@@ -1479,6 +1479,32 @@
           "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         }
+      ],
+      "retailerSources": [
+        {
+          "store": "Compra Gamer",
+          "url": "https://compragamer.com/",
+          "status": "pending_revalidation",
+          "note": "Ficha individual de RTX 5070 encontrada, pero la lectura visible está rastreada el mes anterior; falta confirmar nuevamente precio y stock."
+        },
+        {
+          "store": "Venex",
+          "url": "https://www.venex.com.ar/",
+          "status": "verified_offers_added",
+          "note": "Dos fichas verificadas: RX 9070 XT Reaper 16 GB y RTX 5070 ASUS T1 12 GB."
+        },
+        {
+          "store": "FullH4rd",
+          "url": "https://fullh4rd.com.ar/",
+          "status": "pending_revalidation",
+          "note": "La ficha individual consultada respondió HTTP 403; los precios indexados son antiguos."
+        },
+        {
+          "store": "Libre Opción",
+          "url": "https://libreopcion.com.ar/",
+          "status": "pending_revalidation",
+          "note": "Ficha directa de RTX 5070 Gigabyte Eagle con precio observado, pero sin stock y rastreo antiguo; no se incorpora como oferta vigente."
+        }
       ]
     },
     "BR": {
