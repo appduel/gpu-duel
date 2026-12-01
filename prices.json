@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T18:16:23+00:00",
+  "generatedAt": "2026-12-01T19:05:17Z",
   "source": "GPU Duel · catálogo de ofertas directas",
   "countries": {
     "PE": {
@@ -29,7 +29,7 @@
         },
         {
           "gpu": "rx-9060xt",
-          "amount": 2369.0,
+          "amount": 2369,
           "product": "XFX Swift OC blanca",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -49,7 +49,7 @@
         },
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 1899.0,
+          "amount": 1899,
           "product": "Gigabyte Windforce Max OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -59,7 +59,7 @@
         },
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 1750.0,
+          "amount": 1750,
           "product": "Gigabyte Gaming OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Tiendas TEC",
@@ -69,7 +69,7 @@
         },
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 1950.0,
+          "amount": 1950,
           "product": "ASUS Dual OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "HWT Computers",
@@ -99,7 +99,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 3060.0,
+          "amount": 3060,
           "product": "Gigabyte Gaming OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "PC Master Store",
@@ -109,7 +109,7 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 3609.0,
+          "amount": 3609,
           "product": "XFX Swift",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -119,7 +119,7 @@
         },
         {
           "gpu": "rx-9070-gre",
-          "amount": 2599.0,
+          "amount": 2599,
           "product": "Gigabyte Gaming OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cris Hardware Store",
@@ -139,7 +139,7 @@
         },
         {
           "gpu": "rx-9070-gre",
-          "amount": 2450.0,
+          "amount": 2450,
           "product": "XFX Swift",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "CGS Computer",
@@ -189,7 +189,7 @@
         },
         {
           "gpu": "geforce-rtx-5050",
-          "amount": 1529.0,
+          "amount": 1529,
           "product": "ASUS Dual OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -209,7 +209,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-8-gb",
-          "amount": 1959.0,
+          "amount": 1959,
           "product": "MSI Ventus 2X OC Plus",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -229,7 +229,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-16gb",
-          "amount": 3409.0,
+          "amount": 3409,
           "product": "Zotac Twin Edge OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -239,7 +239,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-16gb",
-          "amount": 3600.0,
+          "amount": 3600,
           "product": "ASUS Dual OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "HWT Computers",
@@ -259,7 +259,7 @@
         },
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 3718.0,
+          "amount": 3718,
           "product": "ASUS T1 OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "La Bruja Store",
@@ -269,7 +269,7 @@
         },
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 3199.0,
+          "amount": 3199,
           "product": "ASUS TUF Gaming OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -281,10 +281,10 @@
           "gpu": "geforce-rtx-5070-ti",
           "amount": 5911.3,
           "product": "Gigabyte Gaming OC",
-          "condition": "Agotado · transferencia o depósito",
+          "condition": "Sin stock · S/ 5,911.30 · transferencia o depósito; sin tarjeta para este importe",
           "store": "TecnoKat",
           "url": "https://tecnokat.com.pe/producto/tarjeta-de-video-16g-gb-rtx5070ti-gm-oc-gd7-com-1005",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -299,7 +299,7 @@
         },
         {
           "gpu": "geforce-rtx-5080",
-          "amount": 8353.0,
+          "amount": 8353,
           "product": "ASUS ROG Astral OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "La Bruja Store",
@@ -311,15 +311,15 @@
           "gpu": "geforce-rtx-5080",
           "amount": 6125,
           "product": "Gigabyte Gaming OC 16 GB",
-          "condition": "Stock publicado · efectivo o transferencia · tarjeta +5 %",
+          "condition": "4 disponibles · USD 1,750.00 / S/ 6,125 en efectivo o transferencia; tarjeta USD 1,837.50 / S/ 6,431.25 (+5%)",
           "store": "Suministros Sercom",
           "url": "https://www.suministrossercom.com/product/geforce-rtx-5080-gaming-oc-16gb/",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "geforce-rtx-5080",
-          "amount": 6000.0,
+          "amount": 6000,
           "product": "Palit GamingPro OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "CGS Computer",
@@ -331,10 +331,10 @@
           "gpu": "geforce-rtx-5090",
           "amount": 29324,
           "product": "ASUS ROG Astral LC OC",
-          "condition": "Stock publicado · transferencia",
+          "condition": "1 en stock · S/ 29,324 por transferencia o depósito; tarjeta web +5%: S/ 30,790.20",
           "store": "CyberCat SAC",
           "url": "https://www.cybercatsac.com/producto/asus-rog-astral-lc-geforce-rtx-5090-32gb-gdrr7-oc-edition",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -349,7 +349,7 @@
         },
         {
           "gpu": "geforce-rtx-5090",
-          "amount": 23909.0,
+          "amount": 23909,
           "product": "MSI Lightning Z",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "La Bruja Store",
@@ -379,7 +379,7 @@
         },
         {
           "gpu": "rx-7600",
-          "amount": 1419.0,
+          "amount": 1419,
           "product": "XFX Speedster QICK 308",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -389,7 +389,7 @@
         },
         {
           "gpu": "rx-7600-xt",
-          "amount": 1978.0,
+          "amount": 1978,
           "product": "XFX Speedster QICK 309",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Smart Business",
@@ -419,7 +419,7 @@
         },
         {
           "gpu": "rx-7700-xt",
-          "amount": 2100.0,
+          "amount": 2100,
           "product": "XFX Speedster QICK 319",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "HWT Computers",
@@ -441,10 +441,10 @@
           "gpu": "rx-7700-xt",
           "amount": 1914,
           "product": "Gigabyte Gaming OC",
-          "condition": "Stock publicado",
+          "condition": "S/ 1,914 publicado · tarjeta S/ 1,990.56 · 12 cuotas de S/ 165.88; stock no especificado",
           "store": "Perú Pixel",
           "url": "https://perupixel.com/producto/tarjeta-de-video-gigabyte-radeon-rx-7700-xt-gaming-oc-12g-12gb-gddr6-pci-e-4-0/",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -459,9 +459,9 @@
         },
         {
           "gpu": "rx-7800-xt",
-          "amount": 2711.0,
+          "amount": 2711,
           "product": "Sapphire Pulse",
-          "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
+          "condition": "S/ 2,711 con Yape o transferencia; tarjeta S/ 2,847 (+5%); consultar disponibilidad",
           "store": "Electro A",
           "url": "https://eac.com.pe/productos/producto/descripcion/amd/componentes-de-pc/tarjetas-de-video/amd-radeon-series/sapphire-pulse-rx-7800-xt-gaming-16gb-gddr6/?producto=43616",
           "checkedAt": "2026-12-01",
@@ -489,7 +489,7 @@
         },
         {
           "gpu": "rx-7900-gre",
-          "amount": 2552.0,
+          "amount": 2552,
           "product": "Gigabyte Gaming OC",
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "GP Perú",
@@ -499,7 +499,7 @@
         },
         {
           "gpu": "rx-7900-gre",
-          "amount": 668.0,
+          "amount": 668,
           "product": "Gigabyte Gaming OC 16 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
@@ -509,7 +509,7 @@
         },
         {
           "gpu": "rx-7900-xt",
-          "amount": 3560.0,
+          "amount": 3560,
           "product": "Gigabyte Gaming OC",
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "GP Perú",
@@ -519,7 +519,7 @@
         },
         {
           "gpu": "rx-7900-xt",
-          "amount": 925.0,
+          "amount": 925,
           "product": "Gigabyte Gaming OC 20 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
@@ -529,9 +529,9 @@
         },
         {
           "gpu": "rx-7900xtx",
-          "amount": 4855.0,
+          "amount": 4855,
           "product": "Gigabyte Gaming OC",
-          "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
+          "condition": "S/ 4,855 con Yape o transferencia; tarjeta S/ 5,098 (+5%); consultar disponibilidad",
           "store": "Electro A",
           "url": "https://eac.com.pe/productos/producto/descripcion/gigabyte/componentes-de-pc/tarjetas-de-video/amd-radeon-series/tarjeta-de-video-gigabyte-rx-7900-xtx-gaming-oc-24g-gddr6-384-bits/?producto=74433",
           "checkedAt": "2026-12-01",
@@ -539,7 +539,7 @@
         },
         {
           "gpu": "rx-7900xtx",
-          "amount": 1250.0,
+          "amount": 1250,
           "product": "Gigabyte Gaming OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
@@ -559,7 +559,7 @@
         },
         {
           "gpu": "geforce-rtx-4090",
-          "amount": 7511.0,
+          "amount": 7511,
           "product": "PNY XLR8 Gaming",
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "GP Perú",
@@ -629,7 +629,7 @@
         },
         {
           "gpu": "geforce-rtx-4070-ti",
-          "amount": 1020.0,
+          "amount": 1020,
           "product": "Gigabyte Gaming OC 12 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
@@ -661,10 +661,10 @@
           "gpu": "geforce-rtx-4060-ti-16-gb",
           "amount": 2137,
           "product": "Gigabyte Windforce OC 16 GB",
-          "condition": "Yape/transferencia S/ 2,137; tarjeta S/ 2,244 (+5%); consultar disponibilidad",
+          "condition": "Agotado · último precio S/ 2,137 con Yape o transferencia; tarjeta S/ 2,244 (+5%)",
           "store": "Electro A",
           "url": "https://eac.com.pe/productos/producto/descripcion/gigabyte/componentes-de-pc/tarjetas-de-video/nvidia-geforce-rtx/tarjeta-de-video-gigabyte-geforce-rtx-4060-ti-windforce-oc-16g-gddr6/?producto=70404",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -679,7 +679,7 @@
         },
         {
           "gpu": "geforce-rtx-4060-ti-8-gb",
-          "amount": 1829.0,
+          "amount": 1829,
           "product": "Gigabyte Windforce OC 8 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
@@ -699,7 +699,7 @@
         },
         {
           "gpu": "geforce-rtx-4060",
-          "amount": 1399.0,
+          "amount": 1399,
           "product": "Gigabyte Windforce OC 8 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Rstore",
@@ -709,7 +709,7 @@
         },
         {
           "gpu": "geforce-rtx-4070-ti-super",
-          "amount": 1050.0,
+          "amount": 1050,
           "product": "MSI Gaming X Slim 16 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
@@ -719,7 +719,7 @@
         },
         {
           "gpu": "rx-9060-xt-8-gb",
-          "amount": 1785.0,
+          "amount": 1785,
           "product": "ASUS Prime OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "La Bruja Store",
@@ -729,7 +729,7 @@
         },
         {
           "gpu": "rx-9060-xt-8-gb",
-          "amount": 1519.0,
+          "amount": 1519,
           "product": "XFX Swift OC",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "PC Master Store",
@@ -835,7 +835,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 20139.0,
+          "amount": 20139,
           "product": "ASUS Prime EVO OC 16 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -895,7 +895,7 @@
         },
         {
           "gpu": "geforce-rtx-5090",
-          "amount": 99999.0,
+          "amount": 99999,
           "product": "Zotac Solid OC White Edition 32 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Ignite Store",
@@ -1025,7 +1025,7 @@
         },
         {
           "gpu": "rx-9070-gre",
-          "amount": 14639.0,
+          "amount": 14639,
           "product": "ASUS 12 GB · 90YV0MW0-M0AA00",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -1037,10 +1037,10 @@
           "gpu": "rx-9060",
           "amount": 7150,
           "product": "Sapphire Pulse OC Bulk 8 GB · 11351-25-18",
-          "condition": "Sin stock actualmente · precio publicado",
+          "condition": "MXN 7,150 publicado · sin stock actualmente",
           "store": "Compugamer",
           "url": "https://compugamer.mx/componentes/tarjeta-de-video-sapphire-pulse-rx9060-8gbgddr6-oc-bulk-11351-25-18",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -1071,7 +1071,7 @@
       "offers": [
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 1088750.0,
+          "amount": 1088750,
           "product": "Placa de Video ASUS DUAL GeForce RTX 5060 8GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1081,7 +1081,7 @@
         },
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 1049510.0,
+          "amount": 1049510,
           "product": "MSI Shadow 2X OC 8 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1101,7 +1101,7 @@
         },
         {
           "gpu": "geforce-rtx-5050",
-          "amount": 912980.0,
+          "amount": 912980,
           "product": "Gigabyte Low Profile OC 8 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1111,7 +1111,7 @@
         },
         {
           "gpu": "geforce-rtx-5050",
-          "amount": 837500.0,
+          "amount": 837500,
           "product": "Placa de Video INNO3D GeForce RTX 5050 8GB GDDR6 Twin X2",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1121,7 +1121,7 @@
         },
         {
           "gpu": "rx-9060xt",
-          "amount": 1200006.0,
+          "amount": 1200006,
           "product": "PowerColor Reaper 16 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1131,7 +1131,7 @@
         },
         {
           "gpu": "rx-9060xt",
-          "amount": 1202900.0,
+          "amount": 1202900,
           "product": "Gigabyte Gaming OC ICE 16 GB",
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "Tienda GNR",
@@ -1141,7 +1141,7 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 1552086.0,
+          "amount": 1552086,
           "product": "PowerColor Reaper 16 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1151,7 +1151,7 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 2010000.0,
+          "amount": 2010000,
           "product": "Placa de Video XFX Radeon RX 9070 XT 16GB GDDR6 Swift White Triple Fan Gaming Edition",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1161,7 +1161,7 @@
         },
         {
           "gpu": "rx-9050-8-gb",
-          "amount": 750550.0,
+          "amount": 750550,
           "product": "Gigabyte Gaming OC 8 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1171,7 +1171,7 @@
         },
         {
           "gpu": "rx-7600",
-          "amount": 955783.0,
+          "amount": 955783,
           "product": "Gigabyte Gaming OC 8 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1181,7 +1181,7 @@
         },
         {
           "gpu": "rx-9060-xt-8-gb",
-          "amount": 883965.0,
+          "amount": 883965,
           "product": "ASUS Prime OC 8 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1191,7 +1191,7 @@
         },
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 1833710.0,
+          "amount": 1833710,
           "product": "Gigabyte Gaming OC 12 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1201,7 +1201,7 @@
         },
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 2026750.0,
+          "amount": 2026750,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5070 12GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1211,7 +1211,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-16gb",
-          "amount": 1909500.0,
+          "amount": 1909500,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5060 Ti 16GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1221,7 +1221,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-16gb",
-          "amount": 1751150.0,
+          "amount": 1751150,
           "product": "MSI Ventus 2X OC Plus 16 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1241,7 +1241,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-8-gb",
-          "amount": 1256250.0,
+          "amount": 1256250,
           "product": "Placa de Video ASUS DUAL GeForce RTX 5060 Ti 8GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1251,7 +1251,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-8-gb",
-          "amount": 1094620.0,
+          "amount": 1094620,
           "product": "MSI Shadow 2X OC Plus 8 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1281,7 +1281,7 @@
         },
         {
           "gpu": "geforce-rtx-5080",
-          "amount": 4003250.0,
+          "amount": 4003250,
           "product": "Placa de Video MSI GeForce RTX 5080 16GB GDDR7 VENTUS 3X OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1291,7 +1291,7 @@
         },
         {
           "gpu": "geforce-rtx-5090",
-          "amount": 20636000.0,
+          "amount": 20636000,
           "product": "Placa de Video Zotac GeForce RTX 5090 32GB GDDR7 SOLID OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1301,7 +1301,7 @@
         },
         {
           "gpu": "geforce-rtx-5070-ti",
-          "amount": 2981500.0,
+          "amount": 2981500,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1321,7 +1321,7 @@
         },
         {
           "gpu": "rx-9060",
-          "amount": 871000.0,
+          "amount": 871000,
           "product": "Placa de Video XFX Radeon RX 9060 8GB GDDR6 SWIFT Gaming Edition OC Black Box",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1331,7 +1331,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 1758750.0,
+          "amount": 1758750,
           "product": "Placa De Video Radeon Rx 9070 16gb Asus Prime Oc Edition",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1341,7 +1341,7 @@
         },
         {
           "gpu": "geforce-rtx-3050-8-gb",
-          "amount": 871000.0,
+          "amount": 871000,
           "product": "Placa de Video Gigabyte GeForce RTX 3050 8GB GDDR6 WINDFORCE 2 OC V2",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1373,35 +1373,35 @@
           "gpu": "rx-7800-xt",
           "amount": 707127.3,
           "product": "Placa de Video Sapphire RX7800 XT Pulse 16Gb",
-          "condition": "Sin stock · descuento por transferencia según ficha",
+          "condition": "Sin stock · ARS 707.127,30 con transferencia en cuotas (13% descuento); precio general ARS 812.790",
           "store": "NB Informática",
           "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-sapphire-rx7800-xt-pulse-16gb/?entry_category_id=15265647&entry_path=category",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "rx-7700-xt",
           "amount": 701046,
           "product": "Placa de Video Sapphire PULSE RX 7700XT 12GB",
-          "condition": "Sin stock · descuento por transferencia según ficha",
+          "condition": "Sin stock · ARS 701.046 con transferencia en cuotas (13% descuento); precio general ARS 805.800",
           "store": "NB Informática",
           "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-sapphire-pulse-rx-7700xt-12gb/?entry_category_id=15265647&entry_path=category",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "rx-7600-xt",
           "amount": 457332.9,
           "product": "Placa de Video Asus Dual RX7600 XT O 16Gb",
-          "condition": "Sin stock · descuento por transferencia según ficha",
+          "condition": "Sin stock · ARS 457.332,90 con transferencia en cuotas (13% descuento); precio general ARS 525.670",
           "store": "NB Informática",
           "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-asus-dual-rx7600-xt-o-16gb/?entry_category_id=15265647&entry_path=category",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "rx-6600",
-          "amount": 391540.0,
+          "amount": 391540,
           "product": "Placa de Video TUL RX 6600 8GB DDR6 OEM",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "NB Informática",
@@ -1411,7 +1411,7 @@
         },
         {
           "gpu": "rx-6400",
-          "amount": 200040.0,
+          "amount": 200040,
           "product": "Placa de Video Sapphire RX 6400 Pulse 4Gb GDDR6",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "NB Informática",
@@ -1421,7 +1421,7 @@
         },
         {
           "gpu": "geforce-rtx-4070-super",
-          "amount": 1086800.0,
+          "amount": 1086800,
           "product": "Placa de Video MSI RTX 4070 Super 12Gb Gaming X Slim",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "NB Informática",
@@ -1433,25 +1433,25 @@
           "gpu": "geforce-rtx-4060-ti-8-gb",
           "amount": 630497.7,
           "product": "Placa de Video Gigabyte RTX4060Ti Gaming OC 8Gb",
-          "condition": "Sin stock · descuento por transferencia según ficha",
+          "condition": "Sin stock · ARS 630.497,70 con transferencia en cuotas (13% descuento); precio general ARS 724.710",
           "store": "NB Informática",
           "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-gigabyte-rtx4060ti-gaming-oc-8gb/?entry_category_id=15265647&entry_path=category",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "geforce-rtx-4070-ti-super",
           "amount": 1296900.3,
           "product": "Placa de Video Gigabyte RTX 4070Ti SUPER WF MAX OC 16Gb",
-          "condition": "Sin stock · descuento por transferencia según ficha",
+          "condition": "Sin stock · ARS 1.296.900,30 con transferencia en cuotas (13% descuento); precio general ARS 1.490.690",
           "store": "NB Informática",
           "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-gigabyte-rtx-4070ti-super-wf-max-oc-16gb/?entry_category_id=15265647&entry_path=category",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "geforce-rtx-3050-6-gb",
-          "amount": 287550.0,
+          "amount": 287550,
           "product": "Placa de Video Gigabyte RTX 3050 Windforce OC 6Gb",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "NB Informática",
@@ -1509,10 +1509,10 @@
           "gpu": "rx-9070xt",
           "amount": 6899.99,
           "product": "Gigabyte Gaming OC ICE 16 GB",
-          "condition": "Compra habilitada · stock no cuantificado · Pix R$ 6.899,99 · tarjeta R$ 8.117,64",
+          "condition": "13 unidades restantes · R$ 6.899,99 à vista no Pix; cartão em até 12x de R$ 676,47 (total R$ 8.117,64)",
           "store": "TerabyteShop",
           "url": "https://www.terabyteshop.com.br/produto/40805/placa-de-video-gigabyte-amd-radeon-rx-9070-xt-gaming-oc-ice-16gb-gddr6-fsr-ray-tracing-gv-r907xgamingocice-16gd",
-          "checkedAt": "2026-11-26",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -1527,22 +1527,22 @@
         },
         {
           "gpu": "rx-9060xt",
-          "amount": 4599.9,
+          "amount": 4499.99,
           "product": "ASUS Prime OC 16 GB",
-          "condition": "Entrega inmediata · Pix o boleto al contado",
+          "condition": "Pronta entrega · R$ 4.499,99 à vista no Pix; cartão em até 12x de R$ 441,18 (total R$ 5.294,11)",
           "store": "TerabyteShop",
           "url": "https://www.terabyteshop.com.br/produto/36459/placa-de-video-asus-amd-radeon-rx-9060-xt-prime-oc-16gb-gddr6-fsr-ray-tracing-90yv0lf1-m0na00",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "rx-9060-xt-8-gb",
-          "amount": 3499.99,
+          "amount": 5174.53,
           "product": "Gigabyte Gaming OC 8 GB",
-          "condition": "5 unidades · Pix o boleto al contado",
+          "condition": "Sem estoque · último preço publicado R$ 5.174,53",
           "store": "TerabyteShop",
           "url": "https://www.terabyteshop.com.br/produto/35984/placa-de-video-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9060xtgaming-oc-8gd",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -1559,10 +1559,10 @@
           "gpu": "rx-9050-8-gb",
           "amount": 2198.99,
           "product": "Gigabyte Gaming OC 8 GB",
-          "condition": "7 unidades · Pix o boleto al contado",
+          "condition": "46 unidades restantes · R$ 2.198,99 à vista no Pix; cartão em até 12x de R$ 215,59 (total R$ 2.587,05)",
           "store": "TerabyteShop",
           "url": "https://www.terabyteshop.com.br/produto/43022/placa-de-video-gigabyte-amd-radeon-rx-9050-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9050gaming-oc-8gd",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -1577,12 +1577,12 @@
         },
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 3499.99,
+          "amount": 3599.99,
           "product": "MSI Shadow 2X OC 8 GB",
-          "condition": "À vista Pix/boleto · pronta entrega",
+          "condition": "Pronta entrega · R$ 3.599,99 à vista no boleto ou Pix; cartão em até 12x de R$ 352,94 (total R$ 4.235,28)",
           "store": "TerabyteShop",
           "url": "https://www.terabyteshop.com.br/produto/38293/placa-de-video-msi-nvidia-geforce-rtx-5060-shadow-2x-oc-8gb-gddr7-dlss-ray-tracing-912-v537-038",
-          "checkedAt": "2026-11-23",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -1699,20 +1699,20 @@
           "gpu": "geforce-rtx-4060-ti-16-gb",
           "amount": 3935.41,
           "product": "Gigabyte Windforce OC 16 GB",
-          "condition": "Sin stock · último precio publicado",
+          "condition": "Sem estoque · último preço publicado R$ 3.935,41",
           "store": "TerabyteShop",
           "url": "https://www.terabyteshop.com.br/produto/27843/placa-de-video-gigabyte-nvidia-geforce-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss-ray-tracing-gv-n406twf2oc-16gd",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
           "gpu": "geforce-rtx-4070-ti-super",
           "amount": 5881.14,
           "product": "Galax SG 1-Click OC 16 GB",
-          "condition": "Sin stock · último precio publicado",
+          "condition": "Sem estoque · último preço publicado R$ 5.881,14",
           "store": "TerabyteShop",
           "url": "https://www.terabyteshop.com.br/produto/27852/placa-de-video-galax-nvidia-geforce-rtx-4070-ti-super-sg-1-click-oc-16gb-gddr6x-dlss-ray-tracing-47uzm6md6mer",
-          "checkedAt": "2026-11-25",
+          "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         },
         {
@@ -1743,7 +1743,7 @@
       "offers": [
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 754900.0,
+          "amount": 754900,
           "product": "MSI GeForce RTX 5070 Shadow 2X OC 12 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Natcom Chile",
@@ -1753,7 +1753,7 @@
         },
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 746890.0,
+          "amount": 746890,
           "product": "MSI GeForce RTX 5070 Ventus 3X OC 12 GB",
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "Framerate Chile",
@@ -1763,7 +1763,7 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 1288690.0,
+          "amount": 1288690,
           "product": "ASUS Prime Radeon RX 9070 XT OC 16 GB · P/N 90YV0L71-M0AA00",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cintegral Chile",
