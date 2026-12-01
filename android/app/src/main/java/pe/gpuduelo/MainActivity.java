@@ -21,8 +21,8 @@ import android.widget.Toast;
 
 public final class MainActivity extends Activity {
     private static final int BACKGROUND = 0xff0b0d0f;
-    private static final String PAGES_HOST = "cesarleo2906.github.io";
-    private static final String ONLINE_URL = "https://cesarleo2906.github.io/gpu-duel/";
+    private static final String PAGES_HOST = "appduel.github.io";
+    private static final String ONLINE_URL = "https://appduel.github.io/gpu-duel/";
     private WebView web;
     private boolean showingOffline;
     private boolean fallbackStarted;
