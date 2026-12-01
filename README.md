@@ -1,6 +1,14 @@
-⁸# GPU Duel v1.0
+# GPU Duel v1.0
 
-Comparador informativo de tarjetas gráficas con precios separados por país. La web estática consulta `prices.json` al abrirse y cuando detecta que vuelve la conexión. Si no puede descargar el catálogo, conserva los últimos datos guardados en el dispositivo.
+Comparador informativo de tarjetas gráficas con precios separados por país. La web consulta `prices.json` al abrirse y cuando detecta que vuelve la conexión. Si no puede descargar el catálogo, conserva los últimos datos guardados en el dispositivo.
+
+## Accesos
+
+- Aplicación web: https://appduel.github.io/gpu-duel/
+- Descargar APK para Android: https://appduel.github.io/gpu-duel/downloads/GPU-Duel.apk
+- Código fuente: https://github.com/appduel/gpu-duel
+
+La APK abre la versión publicada cuando hay internet y conserva una copia integrada para uso sin conexión. Los precios en línea se sincronizan con el catálogo publicado. Para cambios de código, instala la APK descargada nuevamente; las actualizaciones de la aplicación no se instalan solas.
 
 ## Países y monedas
 
@@ -20,8 +28,4 @@ El comprobador no completa CAPTCHAs ni intenta superar bloqueos de tiendas. La m
 
 ## Publicación
 
-En **Settings → Pages**, selecciona **GitHub Actions** como fuente. El workflow publicará `index.html`, `GPU-Duel-v1.0.html`, `prices.json` y `price-audit.json`.
-
-Las copias HTML y APK descargadas son archivos estáticos: no reciben cambios de código automáticamente. La web publicada siempre consulta el catálogo central; para que una APK ya instalada obtenga precios en línea, debe haberse compilado con la versión que incluye la sincronización central.
-
-https://appduel.github.io/gpu-duel/
+En **Settings → Pages**, selecciona **GitHub Actions** como fuente. El workflow publica la web, los archivos del catálogo y la APK en el enlace de descarga permanente indicado arriba.
