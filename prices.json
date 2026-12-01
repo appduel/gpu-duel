@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T04:08:46+00:00",
+  "generatedAt": "2026-12-01T18:11:19+00:00",
   "source": "GPU Duel · catálogo de ofertas directas",
   "countries": {
     "PE": {
@@ -19,7 +19,7 @@
         },
         {
           "gpu": "rx-9060xt",
-          "amount": 2193.75,
+          "amount": 2187.5,
           "product": "Gigabyte Gaming OC Ice",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Gaming World Perú",
@@ -835,7 +835,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 20089.0,
+          "amount": 20139.0,
           "product": "ASUS Prime EVO OC 16 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -1025,7 +1025,7 @@
         },
         {
           "gpu": "rx-9070-gre",
-          "amount": 14259.0,
+          "amount": 14639.0,
           "product": "ASUS 12 GB · 90YV0MW0-M0AA00",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -1071,7 +1071,7 @@
       "offers": [
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 1098500.0,
+          "amount": 1088750.0,
           "product": "Placa de Video ASUS DUAL GeForce RTX 5060 8GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1111,7 +1111,7 @@
         },
         {
           "gpu": "geforce-rtx-5050",
-          "amount": 845000.0,
+          "amount": 837500.0,
           "product": "Placa de Video INNO3D GeForce RTX 5050 8GB GDDR6 Twin X2",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1131,7 +1131,7 @@
         },
         {
           "gpu": "rx-9060xt",
-          "amount": 1194900.0,
+          "amount": 1202900.0,
           "product": "Gigabyte Gaming OC ICE 16 GB",
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "Tienda GNR",
@@ -1151,7 +1151,7 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 2028000.0,
+          "amount": 2010000.0,
           "product": "Placa de Video XFX Radeon RX 9070 XT 16GB GDDR6 Swift White Triple Fan Gaming Edition",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1201,7 +1201,7 @@
         },
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 2044900.0,
+          "amount": 2026750.0,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5070 12GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1211,7 +1211,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-16gb",
-          "amount": 1926600.0,
+          "amount": 1909500.0,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5060 Ti 16GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1241,7 +1241,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-8-gb",
-          "amount": 1267500.0,
+          "amount": 1256250.0,
           "product": "Placa de Video ASUS DUAL GeForce RTX 5060 Ti 8GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1281,7 +1281,7 @@
         },
         {
           "gpu": "geforce-rtx-5080",
-          "amount": 4039100.0,
+          "amount": 4003250.0,
           "product": "Placa de Video MSI GeForce RTX 5080 16GB GDDR7 VENTUS 3X OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1291,7 +1291,7 @@
         },
         {
           "gpu": "geforce-rtx-5090",
-          "amount": 20820800.0,
+          "amount": 20636000.0,
           "product": "Placa de Video Zotac GeForce RTX 5090 32GB GDDR7 SOLID OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1301,7 +1301,7 @@
         },
         {
           "gpu": "geforce-rtx-5070-ti",
-          "amount": 3008200.0,
+          "amount": 2981500.0,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1321,7 +1321,7 @@
         },
         {
           "gpu": "rx-9060",
-          "amount": 878800.0,
+          "amount": 871000.0,
           "product": "Placa de Video XFX Radeon RX 9060 8GB GDDR6 SWIFT Gaming Edition OC Black Box",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1331,7 +1331,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 1774500.0,
+          "amount": 1758750.0,
           "product": "Placa De Video Radeon Rx 9070 16gb Asus Prime Oc Edition",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1341,7 +1341,7 @@
         },
         {
           "gpu": "geforce-rtx-3050-8-gb",
-          "amount": 878800.0,
+          "amount": 871000.0,
           "product": "Placa de Video Gigabyte GeForce RTX 3050 8GB GDDR6 WINDFORCE 2 OC V2",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1763,9 +1763,9 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 999890.0,
+          "amount": 1288690.0,
           "product": "ASUS Prime Radeon RX 9070 XT OC 16 GB · P/N 90YV0L71-M0AA00",
-          "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
+          "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cintegral Chile",
           "url": "https://cintegral.cl/producto/asus-prime-rx9070xt-o16g/",
           "checkedAt": "2026-12-01",
