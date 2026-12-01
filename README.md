@@ -1,4 +1,4 @@
-# GPU Duel v1.0
+⁸# GPU Duel v1.0
 
 Comparador informativo de tarjetas gráficas con precios separados por país. La web estática consulta `prices.json` al abrirse y cuando detecta que vuelve la conexión. Si no puede descargar el catálogo, conserva los últimos datos guardados en el dispositivo.
 
