@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T19:05:17Z",
+  "generatedAt": "2026-12-01T20:10:00Z",
   "source": "GPU Duel · catálogo de ofertas directas",
   "countries": {
     "PE": {
@@ -1456,6 +1456,26 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "NB Informática",
           "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-gigabyte-rtx-3050-windforce-oc-6gb/?entry_category_id=15265647&entry_path=category",
+          "checkedAt": "2026-12-01",
+          "currency": "LOCAL"
+        },
+        {
+          "gpu": "rx-9070xt",
+          "amount": 1549990,
+          "product": "PowerColor Radeon RX 9070 XT Reaper 16 GB GDDR6",
+          "condition": "Precio especial Venex · precio de lista ARS 1.673.990 · hasta 12 cuotas · en stock",
+          "store": "Venex",
+          "url": "https://www.venex.com.ar/placas-de-video/placa-de-video-powercolor-amd-radeon-rx-9070-xt-reaper-16gb-gddr6.html",
+          "checkedAt": "2026-11-29",
+          "currency": "LOCAL"
+        },
+        {
+          "gpu": "geforce-rtx-5070",
+          "amount": 1799999,
+          "product": "ASUS T1 NVIDIA GeForce RTX 5070 12 GB OC",
+          "condition": "Precio especial Venex · precio de lista ARS 1.943.999 · hasta 12 cuotas · en stock",
+          "store": "Venex",
+          "url": "https://www.venex.com.ar/componentes-de-pc/placas-de-video/placa-de-video-asus-t1-nvidia-geforce-rtx-5070-12gb-oc.html",
           "checkedAt": "2026-12-01",
           "currency": "LOCAL"
         }
