@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T20:10:00Z",
+  "generatedAt": "2026-12-01T19:31:08Z",
   "source": "GPU Duel · catálogo de ofertas directas",
   "countries": {
     "PE": {
@@ -1478,6 +1478,16 @@
           "url": "https://www.venex.com.ar/componentes-de-pc/placas-de-video/placa-de-video-asus-t1-nvidia-geforce-rtx-5070-12gb-oc.html",
           "checkedAt": "2026-12-01",
           "currency": "LOCAL"
+        },
+        {
+          "gpu": "geforce-rtx-5070",
+          "amount": 1553413,
+          "product": "Gigabyte GeForce RTX 5070 Eagle OC 12 GB",
+          "condition": "Sin stock según ficha · una cuota con tarjeta de crédito ARS 1.553.413",
+          "store": "Libre Opción",
+          "url": "https://libreopcion.com.ar/placa-de-video-gigabyte-rtx-5070-eagle-oc-12gb-P743636",
+          "checkedAt": "2026-12-01",
+          "currency": "LOCAL"
         }
       ],
       "retailerSources": [
@@ -1502,8 +1512,8 @@
         {
           "store": "Libre Opción",
           "url": "https://libreopcion.com.ar/",
-          "status": "pending_revalidation",
-          "note": "Ficha directa de RTX 5070 Gigabyte Eagle con precio observado, pero sin stock y rastreo antiguo; no se incorpora como oferta vigente."
+          "status": "verified_price_no_stock",
+          "note": "Ficha directa revisada el 2026-12-01: Gigabyte RTX 5070 Eagle OC 12 GB a ARS 1.553.413 en una cuota con tarjeta; sin stock."
         }
       ]
     },
