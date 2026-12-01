@@ -25,6 +25,24 @@
   const doc=frame.contentDocument;
   const apply=()=>{const panel=doc.querySelector('details.app-sources');if(panel && panel.dataset.gpuDuelLegalPatched!=="1"){panel.innerHTML=notice;panel.dataset.gpuDuelLegalPatched="1";}};
   apply();
+  const oldFeed='https://cesarleo2906.github.io/gpu-duel/prices.json';
+  const currentFeed='https://appduel.github.io/gpu-duel/prices.json';
+  const patchPriceFeed=()=>{
+   const win=frame.contentWindow;
+   if(!win||win.__gpuDuelPriceFeedPatched)return;
+   const nativeFetch=win.fetch.bind(win);
+   win.fetch=(resource,options)=>{
+    if(typeof resource==='string')resource=resource.replace(oldFeed,currentFeed);
+    else if(resource&&typeof resource.url==='string'&&resource.url.includes(oldFeed))resource=new win.Request(resource.url.replace(oldFeed,currentFeed),resource);
+    return nativeFetch(resource,options);
+   };
+   win.__gpuDuelPriceFeedPatched=true;
+   const feedInput=doc.getElementById('price-feed-url');
+   if(feedInput)feedInput.value=currentFeed;
+   const syncButton=doc.getElementById('sync-prices');
+   if(syncButton)setTimeout(()=>syncButton.click(),0);
+  };
+  patchPriceFeed();
   new MutationObserver(apply).observe(doc.documentElement,{subtree:true,childList:true,characterData:true});
  });
  frame.src="./app-base.html?refresh="+Date.now();

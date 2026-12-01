@@ -2,6 +2,11 @@ from pathlib import Path
 import re, sys
 p = Path(sys.argv[1])
 s = p.read_text(encoding='utf-8')
+old_host = 'cesarleo2906.github.io'
+new_host = 'appduel.github.io'
+s = s.replace(old_host, new_host)
+if 'https://appduel.github.io/gpu-duel/prices.json' not in s:
+    raise SystemExit('No se encontró el catálogo de precios en el HTML para corregir el enlace')
 notice = '''<details class="app-sources"><summary>Legales, fuentes y metodología</summary>
 <h3>Aviso informativo y uso de marcas</h3>
 <p>GPU Duel v1.0 es una herramienta desarrollada con fines informativos para facilitar la consulta y comparación de tarjetas gráficas, sus características, tecnologías, rendimiento y precios de referencia.</p>
