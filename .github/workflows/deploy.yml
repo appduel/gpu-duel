@@ -3,6 +3,13 @@ name: Deploy GPU Duel and Android APK
 on:
   push:
     branches: [main]
+    paths:
+      - 'index.html'
+      - 'GPU-Duel-v1.0.html'
+      - 'app-base.html'
+      - 'android/**'
+      - 'scripts/patch_android_legal.py'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
