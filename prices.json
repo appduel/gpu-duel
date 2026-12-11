@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T06:47:00+00:00",
+  "generatedAt": "2026-12-11T17:45:56+00:00",
   "source": "GPU Duel · catálogo de ofertas directas",
   "countries": {
     "PE": {
@@ -34,7 +34,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29275-tarjeta-de-video-xfx-swift-radeon-rx-9060-xt-oc-16gb-rx-96ts316w7-gddr6-blanco.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -54,7 +54,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/31384-tarjeta-de-video-gigabyte-rtx-5060-windforce-max-oc-8g-gddr7-gv-n5060wf2maxoc-8gd-128-bit-4719331356699.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -64,7 +64,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Tiendas TEC",
           "url": "https://www.tiendastec.com/tecnologia/tarjeta-de-video-gigabyte-nvidia-geforce-rtx-5060-gaming-8gb/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -194,7 +194,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29553-tarjeta-de-video-asus-rtx-5050-8gb-gddr6-dual-oc-dual-rtx5050-o8g-128-bits-4711636178525.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -214,7 +214,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29060-tarjeta-de-video-msi-rtx-5060-ti-8gb-gddr7-ventus-2x-oc-plus-rtx5060ti-8g-ventus-2x-oc-128-bit.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -274,7 +274,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/28668-tarjeta-de-video-asus-tuf-gaming-rtx-5070-12gb-gddr7-oc-edition-tuf-rtx5070-o12g-gaming-192-bit-4711387870358.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -381,10 +381,10 @@
           "gpu": "rx-7600",
           "amount": 1439.0,
           "product": "XFX Speedster QICK 308",
-          "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
+          "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/32179-tarjeta-de-video-xfx-speedster-qick-308-rx-7600-8gb-rx-76pqickby-gddr6128-bits.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -684,7 +684,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/27529-tarjeta-de-video-gigabyte-rtx-4060-ti-windforce-oc-8gb-gddr6-gv-n406twf2oc-8gd-128-bit-4719331313739.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
@@ -835,7 +835,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 19689.0,
+          "amount": 19589.0,
           "product": "ASUS Prime EVO OC 16 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -1025,7 +1025,7 @@
         },
         {
           "gpu": "rx-9070-gre",
-          "amount": 19429.0,
+          "amount": 19309.0,
           "product": "ASUS 12 GB · 90YV0MW0-M0AA00",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -1071,7 +1071,7 @@
       "offers": [
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 1095250.0,
+          "amount": 1092000.0,
           "product": "Placa de Video ASUS DUAL GeForce RTX 5060 8GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1091,7 +1091,7 @@
         },
         {
           "gpu": "geforce-rtx-5060",
-          "amount": 954999.0,
+          "amount": 961132.41,
           "product": "ASUS Dual OC EVO 8 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Armytech",
@@ -1111,7 +1111,7 @@
         },
         {
           "gpu": "geforce-rtx-5050",
-          "amount": 842500.0,
+          "amount": 840000.0,
           "product": "Placa de Video INNO3D GeForce RTX 5050 8GB GDDR6 Twin X2",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1151,7 +1151,7 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 2022000.0,
+          "amount": 2016000.0,
           "product": "Placa de Video XFX Radeon RX 9070 XT 16GB GDDR6 Swift White Triple Fan Gaming Edition",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1201,7 +1201,7 @@
         },
         {
           "gpu": "geforce-rtx-5070",
-          "amount": 2038850.0,
+          "amount": 2032800.0,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5070 12GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1211,7 +1211,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-16gb",
-          "amount": 1920900.0,
+          "amount": 1915200.0,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5060 Ti 16GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1231,7 +1231,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-16gb",
-          "amount": 1651999.0,
+          "amount": 1662249.86,
           "product": "MSI Shadow 2X OC Plus 16 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Armytech",
@@ -1241,7 +1241,7 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-8-gb",
-          "amount": 1263750.0,
+          "amount": 1260000.0,
           "product": "Placa de Video ASUS DUAL GeForce RTX 5060 Ti 8GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1271,17 +1271,17 @@
         },
         {
           "gpu": "geforce-rtx-5060-ti-8-gb",
-          "amount": 914996.68,
+          "amount": 1061787.87,
           "product": "Gigabyte Windforce OC 8 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Armytech",
           "url": "https://www.armytech.com.ar/placas-de-video/6580-placa-de-video-geforce-rtx-5060-ti-8gb-gigabyte-windforce-oc-gddr7.html",
-          "checkedAt": "2026-11-29",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
           "gpu": "geforce-rtx-5080",
-          "amount": 4027150.0,
+          "amount": 4015200.0,
           "product": "Placa de Video MSI GeForce RTX 5080 16GB GDDR7 VENTUS 3X OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1291,7 +1291,7 @@
         },
         {
           "gpu": "geforce-rtx-5090",
-          "amount": 20759200.0,
+          "amount": 20697600.0,
           "product": "Placa de Video Zotac GeForce RTX 5090 32GB GDDR7 SOLID OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1301,7 +1301,7 @@
         },
         {
           "gpu": "geforce-rtx-5070-ti",
-          "amount": 2999300.0,
+          "amount": 2990400.0,
           "product": "Placa de Video ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1311,7 +1311,7 @@
         },
         {
           "gpu": "geforce-rtx-5070-ti",
-          "amount": 2629999.0,
+          "amount": 2646174.22,
           "product": "MSI Frieren Edition OC 16 GB",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Armytech",
@@ -1321,7 +1321,7 @@
         },
         {
           "gpu": "rx-9060",
-          "amount": 876200.0,
+          "amount": 873600.0,
           "product": "Placa de Video XFX Radeon RX 9060 8GB GDDR6 SWIFT Gaming Edition OC Black Box",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1331,7 +1331,7 @@
         },
         {
           "gpu": "rx-9070",
-          "amount": 1769250.0,
+          "amount": 1764000.0,
           "product": "Placa De Video Radeon Rx 9070 16gb Asus Prime Oc Edition",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1341,7 +1341,7 @@
         },
         {
           "gpu": "geforce-rtx-3050-8-gb",
-          "amount": 876200.0,
+          "amount": 873600.0,
           "product": "Placa de Video Gigabyte GeForce RTX 3050 8GB GDDR6 WINDFORCE 2 OC V2",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "iArStore",
@@ -1804,7 +1804,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Natcom Chile",
           "url": "https://natcomchile.cl/producto/msi-geforce-rtx-5070-12g-shadow-2x-oc-g5070-12s2c/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "currency": "LOCAL"
         },
         {
