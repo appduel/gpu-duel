@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T06:13:29+00:00",
+  "generatedAt": "2026-12-23T19:41:05+00:00",
   "source": "GPU Duel · catálogo de ofertas directas",
   "countries": {
     "PE": {
@@ -11,7 +11,7 @@
           "gpu": "rx-9060xt",
           "amount": 2318.29,
           "product": "Gigabyte Gaming OC Ice",
-          "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
+          "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "HLM Computer",
           "url": "https://hlmcomputer.pe/products/tarjeta-de-video-gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6",
           "checkedAt": "2026-12-23",
@@ -24,7 +24,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Gaming World Perú",
           "url": "https://www.gamingworldperu.com/producto/tarjeta-de-video-gigabyte-rx-9060-xt-16gb-gaming-oc-ice/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -54,7 +54,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/31384-tarjeta-de-video-gigabyte-rtx-5060-windforce-max-oc-8g-gddr7-gv-n5060wf2maxoc-8gd-128-bit-4719331356699.html",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -64,7 +64,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Tiendas TEC",
           "url": "https://www.tiendastec.com/tecnologia/tarjeta-de-video-gigabyte-nvidia-geforce-rtx-5060-gaming-8gb/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -74,7 +74,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "HWT Computers",
           "url": "https://hwtcomputers.com/producto/tarjeta-de-video-asus-geforce-rtx-5060-8gb-gddr7-128bits-dual-oc-90yv0n12-m0aa00/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -244,7 +244,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "HWT Computers",
           "url": "https://hwtcomputers.com/producto/tarjeta-de-video-asus-geforce-rtx-5060-ti/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -414,7 +414,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
           "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7600-xt-gaming-oc-16gb-gddr6/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -424,7 +424,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "HWT Computers",
           "url": "https://hwtcomputers.com/producto/tarjeta-de-video-xfx-speedster-qick-319-radeon-rx-7700-xt-12gb-gddr6-192bits-rx-77tqickb9/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -494,7 +494,7 @@
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "GP Perú",
           "url": "https://gpperu.com/producto/vd16gbrx7900gre/tarjeta-de-video-gigabyte-radeon-rx-7900-gre-gaming-oc-16g-16gb-gddr6-pci-express-40",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -504,7 +504,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
           "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7900-gre-gaming-oc-16gb-gddr6/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -514,7 +514,7 @@
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "GP Perú",
           "url": "https://gpperu.com/producto/vd20gbrx7900xtg/tarjeta-de-video-gigabyte-radeon-rx-7900-xt-gaming-oc-20g-20gb-gddr6-pci-express-40",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -524,7 +524,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
           "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7900-xt-gaming-oc-20gb-gddr6/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -544,7 +544,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
           "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7900-xtx-gaming-ocb-24gb-gddr6/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -564,7 +564,7 @@
           "condition": "Precio publicado en ficha · disponibilidad y modalidad de pago no confirmadas automáticamente",
           "store": "GP Perú",
           "url": "https://gpperu.com/producto/vd24pnrtx4090u3/tarjeta-de-video-pny-geforce-rtx-4090-24gb-xlr8-gaming-24gb-gddr6x-pci-express-40-x16",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -594,7 +594,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cistronix Perú",
           "url": "https://cistronixperu.com/caracteristicas.php?idp=47120",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -614,7 +614,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
           "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rtx-4070-super-windforce-oc-12gb-gddr6x/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -634,7 +634,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
           "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rtx-4070-ti-gaming-oc-12gb-gddr6x/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -684,7 +684,7 @@
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Infotec",
           "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/27529-tarjeta-de-video-gigabyte-rtx-4060-ti-windforce-oc-8gb-gddr6-gv-n406twf2oc-8gd-128-bit-4719331313739.html",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
@@ -714,7 +714,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Teslards",
           "url": "https://store.teslards.pe/product/tarjeta-de-video-msi-rtx-4070-ti-super-16gb-gaming-x-slim-gddr6x/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "USD"
         },
         {
@@ -1025,7 +1025,7 @@
         },
         {
           "gpu": "rx-9070-gre",
-          "amount": 19209.0,
+          "amount": 19109.0,
           "product": "ASUS 12 GB · 90YV0MW0-M0AA00",
           "condition": "Disponible según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Cyberpuerta",
@@ -1141,7 +1141,7 @@
         },
         {
           "gpu": "rx-9070xt",
-          "amount": 1994275.0,
+          "amount": 2099996.0,
           "product": "PowerColor Reaper 16 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1181,7 +1181,7 @@
         },
         {
           "gpu": "rx-9060-xt-8-gb",
-          "amount": 889710.0,
+          "amount": 1324000.0,
           "product": "ASUS Prime OC 8 GB",
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "XT-PC",
@@ -1804,7 +1804,7 @@
           "condition": "Sin stock según ficha · modalidad de pago no confirmada automáticamente",
           "store": "Natcom Chile",
           "url": "https://natcomchile.cl/producto/msi-geforce-rtx-5070-12g-shadow-2x-oc-g5070-12s2c/",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-23",
           "currency": "LOCAL"
         },
         {
