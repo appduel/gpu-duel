@@ -1,16 +1,24 @@
 {
-  "checkedAt": "2026-12-22T19:59:47+00:00",
+  "checkedAt": "2026-12-23T06:13:29+00:00",
   "checkedOffers": 177,
-  "updatedOffers": 72,
+  "updatedOffers": 53,
   "updatedByCountry": {
-    "PE": 35,
+    "PE": 17,
     "MX": 3,
     "AR": 31,
     "BR": 1,
-    "CL": 2
+    "CL": 1
   },
-  "pendingOffers": 105,
+  "pendingOffers": 124,
   "pending": [
+    {
+      "country": "PE",
+      "gpu": "rx-9060xt",
+      "store": "Gaming World Perú",
+      "url": "https://www.gamingworldperu.com/producto/tarjeta-de-video-gigabyte-rx-9060-xt-16gb-gaming-oc-ice/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
     {
       "country": "PE",
       "gpu": "rx-9060xt",
@@ -21,10 +29,18 @@
     },
     {
       "country": "PE",
-      "gpu": "rx-9060xt",
-      "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29275-tarjeta-de-video-xfx-swift-radeon-rx-9060-xt-oc-16gb-rx-96ts316w7-gddr6-blanco.html",
-      "keptCheckedAt": "2026-12-18",
+      "gpu": "geforce-rtx-5060",
+      "store": "HWT Computers",
+      "url": "https://hwtcomputers.com/producto/tarjeta-de-video-asus-geforce-rtx-5060-8gb-gddr7-128bits-dual-oc-90yv0n12-m0aa00/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-5060",
+      "store": "Memory Kings",
+      "url": "https://www.memorykings.pe/producto/356003/",
+      "keptCheckedAt": "2026-11-23",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
@@ -37,11 +53,27 @@
     },
     {
       "country": "PE",
+      "gpu": "rx-9060xt",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29275-tarjeta-de-video-xfx-swift-radeon-rx-9060-xt-oc-16gb-rx-96ts316w7-gddr6-blanco.html",
+      "keptCheckedAt": "2026-12-18",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
       "gpu": "geforce-rtx-5060",
-      "store": "Memory Kings",
-      "url": "https://www.memorykings.pe/producto/356003/",
-      "keptCheckedAt": "2026-11-23",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/31384-tarjeta-de-video-gigabyte-rtx-5060-windforce-max-oc-8g-gddr7-gv-n5060wf2maxoc-8gd-128-bit-4719331356699.html",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-5060",
+      "store": "Tiendas TEC",
+      "url": "https://www.tiendastec.com/tecnologia/tarjeta-de-video-gigabyte-nvidia-geforce-rtx-5060-gaming-8gb/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
     },
     {
       "country": "PE",
@@ -69,11 +101,11 @@
     },
     {
       "country": "PE",
-      "gpu": "rx-9070xt",
-      "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/32220-tarjeta-de-video-vga-xfx-swift-rx-9070-xt-16gb-rx-97tswf3b9256bits-gddr6.html",
-      "keptCheckedAt": "2026-12-06",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+      "gpu": "geforce-rtx-5050",
+      "store": "CGS Computer",
+      "url": "https://gateway.cgs-computer.pe/productos/detalle/?name=TARJETA+DE+VIDEO+GIGABYTE+GEFORCE+RTX+5050+8GB+WINDFORCE+OC&p=MTc2MTA%3D",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "HTTP 404"
     },
     {
       "country": "PE",
@@ -85,11 +117,11 @@
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-5050",
-      "store": "CGS Computer",
-      "url": "https://gateway.cgs-computer.pe/productos/detalle/?name=TARJETA+DE+VIDEO+GIGABYTE+GEFORCE+RTX+5050+8GB+WINDFORCE+OC&p=MTc2MTA%3D",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 404"
+      "gpu": "rx-9070xt",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/32220-tarjeta-de-video-vga-xfx-swift-rx-9070-xt-16gb-rx-97tswf3b9256bits-gddr6.html",
+      "keptCheckedAt": "2026-12-06",
+      "reason": "unavailable: URLError"
     },
     {
       "country": "PE",
@@ -101,26 +133,10 @@
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-5050",
-      "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29553-tarjeta-de-video-asus-rtx-5050-8gb-gddr6-dual-oc-dual-rtx5050-o8g-128-bits-4711636178525.html",
-      "keptCheckedAt": "2026-12-17",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
-      "gpu": "geforce-rtx-5060-ti-8-gb",
-      "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29060-tarjeta-de-video-msi-rtx-5060-ti-8gb-gddr7-ventus-2x-oc-plus-rtx5060ti-8g-ventus-2x-oc-128-bit.html",
-      "keptCheckedAt": "2026-12-17",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
       "gpu": "geforce-rtx-5060-ti-16gb",
-      "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/30851-tarjeta-de-video-zotac-gaming-rtx-5060-ti-twin-edge-oc-16gb-gddr7-128-bit-8886307700629.html",
-      "keptCheckedAt": "2026-12-06",
+      "store": "HWT Computers",
+      "url": "https://hwtcomputers.com/producto/tarjeta-de-video-asus-geforce-rtx-5060-ti/",
+      "keptCheckedAt": "2026-12-22",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
@@ -129,7 +145,15 @@
       "store": "Gaming World Perú",
       "url": "https://www.gamingworldperu.com/producto/tarjeta-de-video-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7/",
       "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 404"
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-5050",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29553-tarjeta-de-video-asus-rtx-5050-8gb-gddr6-dual-oc-dual-rtx5050-o8g-128-bits-4711636178525.html",
+      "keptCheckedAt": "2026-12-17",
+      "reason": "unavailable: URLError"
     },
     {
       "country": "PE",
@@ -138,6 +162,22 @@
       "url": "https://tecnokat.com.pe/producto/tarjeta-de-video-16g-gb-rtx5070ti-gm-oc-gd7-com-1005",
       "keptCheckedAt": "2026-12-01",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-5060-ti-8-gb",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29060-tarjeta-de-video-msi-rtx-5060-ti-8gb-gddr7-ventus-2x-oc-plus-rtx5060ti-8g-ventus-2x-oc-128-bit.html",
+      "keptCheckedAt": "2026-12-17",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-5060-ti-16gb",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/30851-tarjeta-de-video-zotac-gaming-rtx-5060-ti-twin-edge-oc-16gb-gddr7-128-bit-8886307700629.html",
+      "keptCheckedAt": "2026-12-06",
+      "reason": "unavailable: URLError"
     },
     {
       "country": "PE",
@@ -157,17 +197,25 @@
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-5070",
-      "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/28668-tarjeta-de-video-asus-tuf-gaming-rtx-5070-12gb-gddr7-oc-edition-tuf-rtx5070-o12g-gaming-192-bit-4711387870358.html",
-      "keptCheckedAt": "2026-12-17",
+      "gpu": "geforce-rtx-5090",
+      "store": "CyberCat SAC",
+      "url": "https://www.cybercatsac.com/producto/asus-rog-astral-lc-geforce-rtx-5090-32gb-gdrr7-oc-edition",
+      "keptCheckedAt": "2026-12-01",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-5070-ti",
+      "gpu": "geforce-rtx-5070",
       "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29811-tarjeta-de-video-gigabyte-rtx-5070ti-16gb-windforce-oc-sff-gv-n507twf3oc-16gd-256-bits-4719331355579.html",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/28668-tarjeta-de-video-asus-tuf-gaming-rtx-5070-12gb-gddr7-oc-edition-tuf-rtx5070-o12g-gaming-192-bit-4711387870358.html",
+      "keptCheckedAt": "2026-12-17",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-5090",
+      "store": "Gaming World Perú",
+      "url": "https://www.gamingworldperu.com/producto/tarjeta-de-video-palit-geforce-rtx-5090-gamerock-oc-32gb/",
       "keptCheckedAt": "2026-11-25",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
@@ -181,26 +229,18 @@
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-5090",
-      "store": "Gaming World Perú",
-      "url": "https://www.gamingworldperu.com/producto/tarjeta-de-video-palit-geforce-rtx-5090-gamerock-oc-32gb/",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 404"
-    },
-    {
-      "country": "PE",
-      "gpu": "geforce-rtx-5090",
-      "store": "CyberCat SAC",
-      "url": "https://www.cybercatsac.com/producto/asus-rog-astral-lc-geforce-rtx-5090-32gb-gdrr7-oc-edition",
-      "keptCheckedAt": "2026-12-01",
-      "reason": "product page exceeded read limit"
-    },
-    {
-      "country": "PE",
       "gpu": "rx-7600-xt",
       "store": "PC Master Store",
       "url": "https://pcmasterstore.com/product/tarjeta-de-video-xfx-speedtester-rx-7600xt-qick-309-16gb-gddr6/",
       "keptCheckedAt": "2026-11-25",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7700-xt",
+      "store": "HWT Computers",
+      "url": "https://hwtcomputers.com/producto/tarjeta-de-video-xfx-speedster-qick-319-radeon-rx-7700-xt-12gb-gddr6-192bits-rx-77tqickb9/",
+      "keptCheckedAt": "2026-12-22",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
@@ -221,10 +261,18 @@
     },
     {
       "country": "PE",
-      "gpu": "rx-7600",
-      "store": "Infotec",
-      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/32179-tarjeta-de-video-xfx-speedster-qick-308-rx-7600-8gb-rx-76pqickby-gddr6128-bits.html",
-      "keptCheckedAt": "2026-12-18",
+      "gpu": "rx-7800-xt",
+      "store": "Electro A",
+      "url": "https://eac.com.pe/productos/producto/descripcion/amd/componentes-de-pc/tarjetas-de-video/amd-radeon-series/sapphire-pulse-rx-7800-xt-gaming-16gb-gddr6/?producto=43616",
+      "keptCheckedAt": "2026-12-11",
+      "reason": "product page exceeded read limit"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7800-xt",
+      "store": "Compu & Visión",
+      "url": "https://compuvisionperu.pe/CYM/shop-product-detail.php?prod=3672",
+      "keptCheckedAt": "2026-11-25",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
@@ -237,19 +285,43 @@
     },
     {
       "country": "PE",
-      "gpu": "rx-7800-xt",
-      "store": "Compu & Visión",
-      "url": "https://compuvisionperu.pe/CYM/shop-product-detail.php?prod=3672",
-      "keptCheckedAt": "2026-11-25",
+      "gpu": "rx-7900-gre",
+      "store": "GP Perú",
+      "url": "https://gpperu.com/producto/vd16gbrx7900gre/tarjeta-de-video-gigabyte-radeon-rx-7900-gre-gaming-oc-16g-16gb-gddr6-pci-express-40",
+      "keptCheckedAt": "2026-12-22",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
       "country": "PE",
-      "gpu": "rx-7800-xt",
-      "store": "Electro A",
-      "url": "https://eac.com.pe/productos/producto/descripcion/amd/componentes-de-pc/tarjetas-de-video/amd-radeon-series/sapphire-pulse-rx-7800-xt-gaming-16gb-gddr6/?producto=43616",
-      "keptCheckedAt": "2026-12-11",
-      "reason": "product page exceeded read limit"
+      "gpu": "geforce-rtx-5070-ti",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/29811-tarjeta-de-video-gigabyte-rtx-5070ti-16gb-windforce-oc-sff-gv-n507twf3oc-16gd-256-bits-4719331355579.html",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7900-xt",
+      "store": "GP Perú",
+      "url": "https://gpperu.com/producto/vd20gbrx7900xtg/tarjeta-de-video-gigabyte-radeon-rx-7900-xt-gaming-oc-20g-20gb-gddr6-pci-express-40",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7600",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/32179-tarjeta-de-video-xfx-speedster-qick-308-rx-7600-8gb-rx-76pqickby-gddr6128-bits.html",
+      "keptCheckedAt": "2026-12-18",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7600-xt",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7600-xt-gaming-oc-16gb-gddr6/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
     },
     {
       "country": "PE",
@@ -261,6 +333,38 @@
     },
     {
       "country": "PE",
+      "gpu": "geforce-rtx-4090",
+      "store": "GP Perú",
+      "url": "https://gpperu.com/producto/vd24pnrtx4090u3/tarjeta-de-video-pny-geforce-rtx-4090-24gb-xlr8-gaming-24gb-gddr6x-pci-express-40-x16",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7900-gre",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7900-gre-gaming-oc-16gb-gddr6/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7900-xt",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7900-xt-gaming-oc-20gb-gddr6/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "rx-7900xtx",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rx-7900-xtx-gaming-ocb-24gb-gddr6/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
       "gpu": "geforce-rtx-4070-ti",
       "store": "Compu & Visión",
       "url": "https://compuvisionperu.pe/CYM/shop-product-detail.php?prod=2990",
@@ -269,11 +373,19 @@
     },
     {
       "country": "PE",
-      "gpu": "geforce-rtx-4080-super",
-      "store": "Technology",
-      "url": "https://technology.com.pe/producto/tarjeta-de-video-geforce-rtx-4080-super-windforce-v2-16g-16gb-gddr6x-pci-e-4-0/",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+      "gpu": "geforce-rtx-4080",
+      "store": "Cistronix Perú",
+      "url": "https://cistronixperu.com/caracteristicas.php?idp=47120",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-4070-super",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rtx-4070-super-windforce-oc-12gb-gddr6x/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
     },
     {
       "country": "PE",
@@ -285,35 +397,19 @@
     },
     {
       "country": "PE",
+      "gpu": "geforce-rtx-4070-ti",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-rtx-4070-ti-gaming-oc-12gb-gddr6x/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "PE",
       "gpu": "geforce-rtx-4060-ti-8-gb",
       "store": "Computactus",
       "url": "https://computactus.com.pe/web/producto/producto-5117",
       "keptCheckedAt": "2026-11-25",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
-      "gpu": "geforce-rtx-4070-gddr6",
-      "store": "Teslards",
-      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-windforce-2x-oc-v2-12gb-gddr6/",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "PE",
-      "gpu": "geforce-rtx-4060",
-      "store": "Computactus",
-      "url": "https://computactus.com.pe/web/producto/producto-5419",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "MX",
-      "gpu": "rx-9070xt",
-      "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-asus-amd-radeon-rx-9070-xt-oc-16gb-256-bit-gddr6-pci-express-5-0-prime-rx9070xt-o16g-white?id=18903",
-      "keptCheckedAt": "2026-11-26",
-      "reason": "HTTP 403"
     },
     {
       "country": "PE",
@@ -324,18 +420,34 @@
       "reason": "product page exceeded read limit"
     },
     {
-      "country": "MX",
-      "gpu": "rx-9060xt",
-      "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-asus-dual-radeon-rx-9060-xt-16gb-128-bit-gddr6-pci-express-5-0-dual-rx9060xt-16g-abf?id=18023",
+      "country": "PE",
+      "gpu": "geforce-rtx-4060",
+      "store": "Computactus",
+      "url": "https://computactus.com.pe/web/producto/producto-5419",
       "keptCheckedAt": "2026-11-25",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-4080-super",
+      "store": "Technology",
+      "url": "https://technology.com.pe/producto/tarjeta-de-video-geforce-rtx-4080-super-windforce-v2-16g-16gb-gddr6x-pci-e-4-0/",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "MX",
+      "gpu": "rx-9070xt",
+      "store": "DD Tech",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-asus-amd-radeon-rx-9070-xt-oc-16gb-256-bit-gddr6-pci-express-5-0-prime-rx9070xt-o16g-white?id=18903",
+      "keptCheckedAt": "2026-11-26",
       "reason": "HTTP 403"
     },
     {
       "country": "MX",
-      "gpu": "geforce-rtx-5070",
+      "gpu": "rx-9060xt",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-pny-nvidia-geforce-rtx-5070-12gb-192-bit-gddr7-pci-express-x16-5-0-vcg507012tfxpb1-o?id=18312",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-asus-dual-radeon-rx-9060-xt-16gb-128-bit-gddr6-pci-express-5-0-dual-rx9060xt-16g-abf?id=18023",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -357,17 +469,17 @@
     },
     {
       "country": "MX",
-      "gpu": "rx-9060-xt-8-gb",
+      "gpu": "geforce-rtx-5070",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-asrock-amd-radeon-rx-9060-xt-steel-legend-8gb-128-bit-gddr6-pci-express-x16-5-0-rx9060xt-sl-8go?id=18573",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-pny-nvidia-geforce-rtx-5070-12gb-192-bit-gddr7-pci-express-x16-5-0-vcg507012tfxpb1-o?id=18312",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
     {
       "country": "MX",
-      "gpu": "geforce-rtx-5050",
+      "gpu": "rx-9060-xt-8-gb",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-gigabyte-nvidia-geforce-rtx-5050-windforce-oc-v2-8gb-gddr6-128-bit-dlss-4-pcie-5-0-gv-n5050wf2ocv2-8gd?id=19395",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-asrock-amd-radeon-rx-9060-xt-steel-legend-8gb-128-bit-gddr6-pci-express-x16-5-0-rx9060xt-sl-8go?id=18573",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -381,17 +493,17 @@
     },
     {
       "country": "MX",
-      "gpu": "rx-9070",
+      "gpu": "geforce-rtx-5050",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-grafica-asus-prime-radeon-rx-9070-evo-oc-prime-rx9070-o16g-evo-16-gb-gddr6-256-bits-pcie-5-0-triple-ventilador-prime-rx9070-o16g-evo?id=20264",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-gigabyte-nvidia-geforce-rtx-5050-windforce-oc-v2-8gb-gddr6-128-bit-dlss-4-pcie-5-0-gv-n5050wf2ocv2-8gd?id=19395",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
     {
       "country": "MX",
-      "gpu": "rx-7800-xt",
+      "gpu": "rx-9070",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-asrock-challenger-radeon-rx-7800-xt-oc-16gb-gddr6-pciexpress4-0-x16-rx7800xt-cl-16go-gratis-juego-monster-hunter-wilds?id=14912",
+      "url": "https://ddtech.mx/producto/tarjeta-grafica-asus-prime-radeon-rx-9070-evo-oc-prime-rx9070-o16g-evo-16-gb-gddr6-256-bits-pcie-5-0-triple-ventilador-prime-rx9070-o16g-evo?id=20264",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -405,9 +517,9 @@
     },
     {
       "country": "MX",
-      "gpu": "rx-7700-xt",
+      "gpu": "rx-7800-xt",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-speedster-qick-319-amd-radeon-rx-7700-xt-12gb-192-bit-gddr6-pci-express-4-0-rx-77tqickb9-gratis-juego-monster-hunter-wilds?id=15562",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-asrock-challenger-radeon-rx-7800-xt-oc-16gb-gddr6-pciexpress4-0-x16-rx7800xt-cl-16go-gratis-juego-monster-hunter-wilds?id=14912",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -421,11 +533,27 @@
     },
     {
       "country": "MX",
+      "gpu": "rx-7700-xt",
+      "store": "DD Tech",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-speedster-qick-319-amd-radeon-rx-7700-xt-12gb-192-bit-gddr6-pci-express-4-0-rx-77tqickb9-gratis-juego-monster-hunter-wilds?id=15562",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "HTTP 403"
+    },
+    {
+      "country": "MX",
       "gpu": "rx-6500-xt-8-gb",
       "store": "DD Tech",
       "url": "https://ddtech.mx/producto/tarjeta-de-video-sapphire-amd-radeon-rx-6500-xt-itx-pure-oc-8gb-64-bit-gddr6-pci-express-x4-4-0-11314-06-20g?id=15552",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
+    },
+    {
+      "country": "PE",
+      "gpu": "geforce-rtx-4070-gddr6",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-gigabyte-windforce-2x-oc-v2-12gb-gddr6/",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "unavailable: URLError"
     },
     {
       "country": "MX",
@@ -461,17 +589,17 @@
     },
     {
       "country": "MX",
-      "gpu": "rx-7600",
+      "gpu": "geforce-rtx-5080",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-rx-7600-swft-210-speedster-swft-210-amd-radeon-8gb-128-bit-gddr6-pci-express-4-0-rx-76pswf-1?id=17006",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16gb-gddr7-pci-express-5-0-x16-gv-n5080wf3oc-16gd-rtxs50?id=16629",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
     {
       "country": "MX",
-      "gpu": "geforce-rtx-5080",
+      "gpu": "rx-7600",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-gigabyte-nvidia-geforce-rtx-5080-windforce-oc-sff-16gb-gddr7-pci-express-5-0-x16-gv-n5080wf3oc-16gd-rtxs50?id=16629",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-rx-7600-swft-210-speedster-swft-210-amd-radeon-8gb-128-bit-gddr6-pci-express-4-0-rx-76pswf-1?id=17006",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -485,14 +613,6 @@
     },
     {
       "country": "MX",
-      "gpu": "rx-6800",
-      "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-amd-radeon-xfx-rx-6800-speedtester-swft-319-16gb-256-bit-gddr6-pci-express-4-0-rx-68xlaqfd9?id=16686",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "MX",
       "gpu": "rx-7600-xt",
       "store": "DD Tech",
       "url": "https://ddtech.mx/producto/tarjeta-de-video-sapphire-amd-radeon-rx-7600-xt-16gb-128-bit-gdrr6-pci-express-4-0-x8-11339-04-20g",
@@ -501,9 +621,17 @@
     },
     {
       "country": "MX",
-      "gpu": "rx-6650-xt",
+      "gpu": "rx-6800",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-rx-6650-xt-speedster-swft-210-amd-radeon-8gb-128-bit-gddr6-pci-express-4-0-rx-665x8dfdy?id=16627",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-amd-radeon-xfx-rx-6800-speedtester-swft-319-16gb-256-bit-gddr6-pci-express-4-0-rx-68xlaqfd9?id=16686",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "HTTP 403"
+    },
+    {
+      "country": "MX",
+      "gpu": "rx-7900-gre",
+      "store": "DD Tech",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-radeon-rx-7900-gre-16gb-256-bit-pci-e-4-0-gddr6-hdmi-displayport-rx-79gmercbr?id=16281",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -517,11 +645,19 @@
     },
     {
       "country": "MX",
-      "gpu": "rx-7900-gre",
+      "gpu": "rx-6650-xt",
       "store": "DD Tech",
-      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-radeon-rx-7900-gre-16gb-256-bit-pci-e-4-0-gddr6-hdmi-displayport-rx-79gmercbr?id=16281",
+      "url": "https://ddtech.mx/producto/tarjeta-de-video-xfx-rx-6650-xt-speedster-swft-210-amd-radeon-8gb-128-bit-gddr6-pci-express-4-0-rx-665x8dfdy?id=16627",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
+    },
+    {
+      "country": "MX",
+      "gpu": "rx-9060",
+      "store": "Compugamer",
+      "url": "https://compugamer.mx/componentes/tarjeta-de-video-sapphire-pulse-rx9060-8gbgddr6-oc-bulk-11351-25-18",
+      "keptCheckedAt": "2026-12-01",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
       "country": "MX",
@@ -538,14 +674,6 @@
       "url": "https://ddtech.mx/producto/tarjeta-de-video-zotac-nvidia-geforce-rtx-4070-super-12gb-192-bit-gddr6x-pci-express-x16-4-0-zt-d40720j-10p?id=15814",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
-    },
-    {
-      "country": "MX",
-      "gpu": "rx-9060",
-      "store": "Compugamer",
-      "url": "https://compugamer.mx/componentes/tarjeta-de-video-sapphire-pulse-rx9060-8gbgddr6-oc-bulk-11351-25-18",
-      "keptCheckedAt": "2026-12-01",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
       "country": "AR",
@@ -581,11 +709,11 @@
     },
     {
       "country": "AR",
-      "gpu": "rx-9070-gre",
-      "store": "Click Gaming",
-      "url": "https://clickgaming.com.ar/producto/placa-de-video-asus-prime-rx-9070gre-o12gb/",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 404"
+      "gpu": "rx-7700-xt",
+      "store": "NB Informática",
+      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-sapphire-pulse-rx-7700xt-12gb/?entry_category_id=15265647&entry_path=category",
+      "keptCheckedAt": "2026-12-01",
+      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
     {
       "country": "AR",
@@ -597,9 +725,9 @@
     },
     {
       "country": "AR",
-      "gpu": "rx-7700-xt",
+      "gpu": "geforce-rtx-4060-ti-8-gb",
       "store": "NB Informática",
-      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-sapphire-pulse-rx-7700xt-12gb/?entry_category_id=15265647&entry_path=category",
+      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-gigabyte-rtx4060ti-gaming-oc-8gb/?entry_category_id=15265647&entry_path=category",
       "keptCheckedAt": "2026-12-01",
       "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
     },
@@ -613,18 +741,10 @@
     },
     {
       "country": "AR",
-      "gpu": "geforce-rtx-4060-ti-8-gb",
-      "store": "NB Informática",
-      "url": "https://www.nbinformatica.com.ar/productos/placa-de-video-gigabyte-rtx4060ti-gaming-oc-8gb/?entry_category_id=15265647&entry_path=category",
-      "keptCheckedAt": "2026-12-01",
-      "reason": "exact model/VRAM, structured price, or currency not confirmed on product page"
-    },
-    {
-      "country": "BR",
-      "gpu": "rx-9070",
-      "store": "Pichau",
-      "url": "https://www.pichau.com.br/placa-de-video-powercolor-radeon-rx-9070-reaper-16gb-gddr6-256-bit-rx9070-16g-a",
-      "keptCheckedAt": "2026-11-25",
+      "gpu": "rx-9070xt",
+      "store": "Venex",
+      "url": "https://www.venex.com.ar/placas-de-video/placa-de-video-powercolor-amd-radeon-rx-9070-xt-reaper-16gb-gddr6.html",
+      "keptCheckedAt": "2026-11-29",
       "reason": "HTTP 403"
     },
     {
@@ -636,11 +756,19 @@
       "reason": "HTTP 403"
     },
     {
-      "country": "AR",
-      "gpu": "rx-9070xt",
-      "store": "Venex",
-      "url": "https://www.venex.com.ar/placas-de-video/placa-de-video-powercolor-amd-radeon-rx-9070-xt-reaper-16gb-gddr6.html",
-      "keptCheckedAt": "2026-11-29",
+      "country": "PE",
+      "gpu": "geforce-rtx-4060-ti-8-gb",
+      "store": "Infotec",
+      "url": "https://infotec.com.pe/tarjetas-de-video-tarjeta-grafica/27529-tarjeta-de-video-gigabyte-rtx-4060-ti-windforce-oc-8gb-gddr6-gv-n406twf2oc-8gd-128-bit-4719331313739.html",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "BR",
+      "gpu": "rx-9070",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/placa-de-video-powercolor-radeon-rx-9070-reaper-16gb-gddr6-256-bit-rx9070-16g-a",
+      "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
     {
@@ -669,6 +797,14 @@
     },
     {
       "country": "BR",
+      "gpu": "rx-9070xt",
+      "store": "TerabyteShop",
+      "url": "https://www.terabyteshop.com.br/produto/40805/placa-de-video-gigabyte-amd-radeon-rx-9070-xt-gaming-oc-ice-16gb-gddr6-fsr-ray-tracing-gv-r907xgamingocice-16gd",
+      "keptCheckedAt": "2026-12-01",
+      "reason": "HTTP 403"
+    },
+    {
+      "country": "BR",
       "gpu": "rx-9060xt",
       "store": "Pichau",
       "url": "https://www.pichau.com.br/placa-de-video-powercolor-radeon-rx-9060-xt-reaper-16gb-gddr6-128-bit-rx9060xt-16g-a-nac",
@@ -680,14 +816,6 @@
       "gpu": "rx-9060xt",
       "store": "TerabyteShop",
       "url": "https://www.terabyteshop.com.br/produto/36459/placa-de-video-asus-amd-radeon-rx-9060-xt-prime-oc-16gb-gddr6-fsr-ray-tracing-90yv0lf1-m0na00",
-      "keptCheckedAt": "2026-12-01",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
-      "gpu": "rx-9070xt",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/40805/placa-de-video-gigabyte-amd-radeon-rx-9070-xt-gaming-oc-ice-16gb-gddr6-fsr-ray-tracing-gv-r907xgamingocice-16gd",
       "keptCheckedAt": "2026-12-01",
       "reason": "HTTP 403"
     },
@@ -709,14 +837,6 @@
     },
     {
       "country": "BR",
-      "gpu": "geforce-rtx-5060",
-      "store": "Pichau",
-      "url": "https://www.pichau.com.br/placa-de-video-palit-geforce-rtx-5060-infinity-2-oc-8gb-gddr7-128-bit-ne75060v19p1-gb2063l-nac",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
       "gpu": "rx-9050-8-gb",
       "store": "TerabyteShop",
       "url": "https://www.terabyteshop.com.br/produto/43022/placa-de-video-gigabyte-amd-radeon-rx-9050-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9050gaming-oc-8gd",
@@ -726,17 +846,17 @@
     {
       "country": "BR",
       "gpu": "geforce-rtx-5060",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/38293/placa-de-video-msi-nvidia-geforce-rtx-5060-shadow-2x-oc-8gb-gddr7-dlss-ray-tracing-912-v537-038",
-      "keptCheckedAt": "2026-12-01",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/placa-de-video-palit-geforce-rtx-5060-infinity-2-oc-8gb-gddr7-128-bit-ne75060v19p1-gb2063l-nac",
+      "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
     {
       "country": "BR",
-      "gpu": "geforce-rtx-5050",
-      "store": "Pichau",
-      "url": "https://www.pichau.com.br/placa-de-video-zotac-geforce-rtx-5050-gaming-twin-edge-oc-8gb-gddr6-128-bit-zt-b50500h-10m-nac",
-      "keptCheckedAt": "2026-11-25",
+      "gpu": "geforce-rtx-5060",
+      "store": "TerabyteShop",
+      "url": "https://www.terabyteshop.com.br/produto/38293/placa-de-video-msi-nvidia-geforce-rtx-5060-shadow-2x-oc-8gb-gddr7-dlss-ray-tracing-912-v537-038",
+      "keptCheckedAt": "2026-12-01",
       "reason": "HTTP 403"
     },
     {
@@ -757,9 +877,9 @@
     },
     {
       "country": "BR",
-      "gpu": "geforce-rtx-5090",
+      "gpu": "geforce-rtx-5050",
       "store": "Pichau",
-      "url": "https://www.pichau.com.br/placa-de-video-palit-geforce-rtx-5090-gamerock-32gb-gddr7-512-bit-ne75090019r5-gb2020g-nac",
+      "url": "https://www.pichau.com.br/placa-de-video-zotac-geforce-rtx-5050-gaming-twin-edge-oc-8gb-gddr6-128-bit-zt-b50500h-10m-nac",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -773,14 +893,6 @@
     },
     {
       "country": "BR",
-      "gpu": "rx-7900xtx",
-      "store": "Pichau",
-      "url": "https://www.pichau.com.br/placa-de-video-asrock-radeon-rx-7900-xtx-phantom-gaming-oc-24gb-gddr6-384-bit-90-ga3yzz-00uanf",
-      "keptCheckedAt": "2026-11-25",
-      "reason": "HTTP 403"
-    },
-    {
-      "country": "BR",
       "gpu": "geforce-rtx-5070-ti",
       "store": "Pichau",
       "url": "https://www.pichau.com.br/placa-de-video-gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16gb-gddr7-256-bit-gv-n507twf3oc-16gd-nac",
@@ -789,9 +901,17 @@
     },
     {
       "country": "BR",
-      "gpu": "rx-7600-xt",
+      "gpu": "geforce-rtx-5090",
       "store": "Pichau",
-      "url": "https://www.pichau.com.br/placa-de-video-sapphire-radeon-rx-7600-xt-pulse-oc-16gb-gddr6-128-bit-11339-04-20g",
+      "url": "https://www.pichau.com.br/placa-de-video-palit-geforce-rtx-5090-gamerock-32gb-gddr7-512-bit-ne75090019r5-gb2020g-nac",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "HTTP 403"
+    },
+    {
+      "country": "BR",
+      "gpu": "rx-7900xtx",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/placa-de-video-asrock-radeon-rx-7900-xtx-phantom-gaming-oc-24gb-gddr6-384-bit-90-ga3yzz-00uanf",
       "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
@@ -805,10 +925,10 @@
     },
     {
       "country": "BR",
-      "gpu": "geforce-rtx-4060-ti-16-gb",
-      "store": "TerabyteShop",
-      "url": "https://www.terabyteshop.com.br/produto/27843/placa-de-video-gigabyte-nvidia-geforce-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss-ray-tracing-gv-n406twf2oc-16gd",
-      "keptCheckedAt": "2026-12-01",
+      "gpu": "rx-7600-xt",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/placa-de-video-sapphire-radeon-rx-7600-xt-pulse-oc-16gb-gddr6-128-bit-11339-04-20g",
+      "keptCheckedAt": "2026-11-25",
       "reason": "HTTP 403"
     },
     {
@@ -817,6 +937,14 @@
       "store": "Pichau",
       "url": "https://www.pichau.com.br/placa-de-video-gigabyte-radeon-rx-7700-xt-gaming-oc-12gb-gddr6-192-bit-gv-r77xtgaming-oc-12gd",
       "keptCheckedAt": "2026-11-25",
+      "reason": "HTTP 403"
+    },
+    {
+      "country": "BR",
+      "gpu": "geforce-rtx-4060-ti-16-gb",
+      "store": "TerabyteShop",
+      "url": "https://www.terabyteshop.com.br/produto/27843/placa-de-video-gigabyte-nvidia-geforce-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss-ray-tracing-gv-n406twf2oc-16gd",
+      "keptCheckedAt": "2026-12-01",
       "reason": "HTTP 403"
     },
     {
@@ -844,12 +972,36 @@
       "reason": "HTTP 403"
     },
     {
+      "country": "PE",
+      "gpu": "geforce-rtx-4070-ti-super",
+      "store": "Teslards",
+      "url": "https://store.teslards.pe/product/tarjeta-de-video-msi-rtx-4070-ti-super-16gb-gaming-x-slim-gddr6x/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
+    },
+    {
       "country": "CL",
       "gpu": "rx-9070xt",
       "store": "Cintegral Chile",
       "url": "https://cintegral.cl/producto/asus-prime-rx9070xt-o16g/",
       "keptCheckedAt": "2026-12-21",
       "reason": "HTTP 404"
+    },
+    {
+      "country": "AR",
+      "gpu": "rx-9070-gre",
+      "store": "Click Gaming",
+      "url": "https://clickgaming.com.ar/producto/placa-de-video-asus-prime-rx-9070gre-o12gb/",
+      "keptCheckedAt": "2026-11-25",
+      "reason": "unavailable: URLError"
+    },
+    {
+      "country": "CL",
+      "gpu": "geforce-rtx-5070",
+      "store": "Natcom Chile",
+      "url": "https://natcomchile.cl/producto/msi-geforce-rtx-5070-12g-shadow-2x-oc-g5070-12s2c/",
+      "keptCheckedAt": "2026-12-22",
+      "reason": "unavailable: URLError"
     }
   ]
 }
